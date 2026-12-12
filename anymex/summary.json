@@ -1,6 +1,6 @@
 {
   "output_root": "/home/runner/work/sources-dart/sources-dart/anymex",
-  "total_repositories": 6,
+  "total_repositories": 4,
   "canonical_types": [
     "anime",
     "manga",
@@ -9,9 +9,9 @@
   ],
   "statistics": {
     "files_found": 266,
-    "files_processed": 263,
+    "files_processed": 260,
     "files_failed": 6,
-    "api_added": 3
+    "api_added": 0
   },
   "repositories": {
     "xdfkenny": {
@@ -337,14 +337,13 @@
         "anime",
         "other"
       ],
-      "total_sources": 6,
+      "total_sources": 5,
       "sources_by_type": {
         "anime": {
-          "count": 3,
+          "count": 2,
           "sources": [
             "Kinoger",
-            "Moflix",
-            "Movie2k"
+            "Moflix"
           ]
         },
         "other": {
@@ -353,34 +352,6 @@
             "Unknown",
             "Unknown",
             "NFLBite"
-          ]
-        }
-      }
-    },
-    "soony5": {
-      "types": [
-        "novels"
-      ],
-      "total_sources": 1,
-      "sources_by_type": {
-        "novels": {
-          "count": 1,
-          "sources": [
-            "MangaWorld Novels"
-          ]
-        }
-      }
-    },
-    "justbbcr": {
-      "types": [
-        "anime"
-      ],
-      "total_sources": 1,
-      "sources_by_type": {
-        "anime": {
-          "count": 1,
-          "sources": [
-            "StreameX"
           ]
         }
       }

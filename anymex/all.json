@@ -85,35 +85,6 @@
           "languageClean": "German",
           "hasDub": false,
           "hasSub": false
-        },
-        {
-          "id": "j5Oqv",
-          "sourceName": "Movie2k",
-          "iconUrl": "https://favicon.im/movie2k.cx?larger=true",
-          "version": "0.1.2",
-          "language": "German",
-          "streamType": "MP4",
-          "quality": "1080p - 720p - DVD - CAM",
-          "baseUrl": "https://movie2k.cx/",
-          "scriptUrl": "https://raw.githubusercontent.com/CPRmichel/sora-movie2k-module/main/movie2k.js",
-          "softsub": false,
-          "manifestUrl": "https://raw.githubusercontent.com/CPRmichel/sora-movie2k-module/refs/heads/main/movie2k.json",
-          "status": "active",
-          "addedAt": "2026-04-22 15:30:23",
-          "installCount": 0,
-          "type": "shows/movies",
-          "note": "",
-          "recommendation": 0,
-          "downloadSupport": "",
-          "combo": false,
-          "featured": 0,
-          "author": {
-            "name": "shadowbroker",
-            "icon": "https://favicon.im/movie2k.cx?larger=true"
-          },
-          "languageClean": "German",
-          "hasDub": false,
-          "hasSub": false
         }
       ],
       "other": [
@@ -910,44 +881,6 @@
     }
   },
   {
-    "author": "justbbcr",
-    "repo": "https://github.com/justbbcr/streamex.git",
-    "types": {
-      "anime": [
-        {
-          "id": "j6VYM",
-          "sourceName": "StreameX",
-          "iconUrl": "https://www.streamex.net/favicon.ico",
-          "version": "1.0.4",
-          "language": "French",
-          "streamType": "MP4",
-          "quality": "1080p",
-          "baseUrl": "https://www.streamex.net/",
-          "scriptUrl": "https://raw.githubusercontent.com/justbbcr/streamex/main/streamex.js",
-          "softsub": true,
-          "manifestUrl": "https://raw.githubusercontent.com/justbbcr/streamex/main/streamex.json",
-          "status": "active",
-          "addedAt": "2026-03-08 21:09:33",
-          "installCount": 26,
-          "type": "anime/shows/movies",
-          "note": "",
-          "recommendation": 0,
-          "downloadSupport": true,
-          "combo": false,
-          "featured": 0,
-          "author": {
-            "name": "Kamizu",
-            "icon": "https://git.luna-app.eu/ibro/services/raw/branch/main/profile.jpg",
-            "url": "https://github.com/justbbcr"
-          },
-          "languageClean": "French",
-          "hasDub": false,
-          "hasSub": true
-        }
-      ]
-    }
-  },
-  {
     "author": "mxfia19",
     "repo": "https://gitlab.com/mxfia19-group/module-sora.git",
     "types": {
@@ -1340,44 +1273,6 @@
           "supportsLuna": false,
           "changelog": "ajout de luminous pour eviter les pubs",
           "languageClean": "Multi",
-          "hasDub": false,
-          "hasSub": false
-        }
-      ]
-    }
-  },
-  {
-    "author": "soony5",
-    "repo": "https://github.com/Soony5/MangaWorld.git",
-    "types": {
-      "novels": [
-        {
-          "id": "jEY0b",
-          "sourceName": "MangaWorld Novels",
-          "iconUrl": "https://raw.githubusercontent.com/Soony5/MangaWorld/refs/heads/main/android-icon-192x192.png",
-          "version": "1.0.0",
-          "language": "Italian",
-          "streamType": "novels",
-          "quality": "Alta",
-          "baseUrl": "https://www.mangaworld.mx/",
-          "scriptUrl": "https://raw.githubusercontent.com/Soony5/MangaWorld/refs/heads/main/mangaworld.js",
-          "softsub": false,
-          "manifestUrl": "https://raw.githubusercontent.com/Soony5/MangaWorld/refs/heads/main/mangaworld.json",
-          "status": "active",
-          "addedAt": "2026-04-24 16:10:02",
-          "installCount": 0,
-          "type": "novels",
-          "note": "",
-          "recommendation": 0,
-          "downloadSupport": "",
-          "combo": false,
-          "featured": 0,
-          "author": {
-            "name": "Soony5",
-            "icon": "https://files.catbox.moe/8r9nye.png",
-            "url": "https://github.com/Soony5"
-          },
-          "languageClean": "Italian",
           "hasDub": false,
           "hasSub": false
         }
