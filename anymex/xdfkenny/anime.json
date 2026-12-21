@@ -127,21 +127,21 @@
   },
   {
     "sourceName": "1TamilCrow",
-    "iconUrl": "https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img/https://www.1tamilcrow.net/wp-content/uploads/2020/09/Tamil-Crow-e1600735514979.png",
+    "iconUrl": "https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img/https://www.1tamilcrow.com/wp-content/uploads/2020/09/Tamil-Crow-e1600735514979.png",
     "author": {
       "name": "xdfkenny",
       "icon": "https://yt3.googleusercontent.com/NHr6Y6qhYIUeoyIBdgeEYArXI1_ebVcLAuf562jPB6WSFTunOwPVuWC90eAG1zmeD6_Wy9_0mTs=s160-c-k-c0x00ffffff-no-rj",
       "url": "https://github.com/xdfkenny"
     },
-    "version": "1.0.5",
+    "version": "1.0.6",
     "language": "Tamil",
     "languageType": [
       "Native"
     ],
     "streamType": "HLS",
     "quality": "1080p",
-    "baseUrl": "https://www.1tamilcrow.net/",
-    "searchBaseUrl": "https://www.1tamilcrow.net/",
+    "baseUrl": "https://www.1tamilcrow.com/",
+    "searchBaseUrl": "https://www.1tamilcrow.com/",
     "scriptUrl": "https://raw.githubusercontent.com/xdfkenny/xdfkenny-sora-modules/main/1tamilcrow/1tamilcrow.js",
     "type": "anime",
     "asyncJS": true,
@@ -520,6 +520,41 @@
   {
     "sourceName": "AniDB",
     "iconUrl": "https://anidb.app/images/fav-192.png",
+    "author": {
+      "name": "xdfkenny",
+      "icon": "https://yt3.googleusercontent.com/NHr6Y6qhYIUeoyIBdgeEYArXI1_ebVcLAuf562jPB6WSFTunOwPVuWC90eAG1zmeD6_Wy9_0mTs=s160-c-k-c0x00ffffff-no-rj",
+      "url": "https://github.com/xdfkenny"
+    },
+    "description": "Módulo de AniDB (anidb.app) — el mismo backend que usa ani-cli: búsqueda vía /browse, episodios del API público frontend y streams HLS multi-idioma (jpn/eng) desde los embeds JWPlayer (hls.anidb.app).",
+    "version": "1.0.0",
+    "language": "English (SUB/DUB)",
+    "streamType": "HLS",
+    "quality": "1080p",
+    "baseUrl": "https://anidb.app/",
+    "searchBaseUrl": "https://anidb.app/browse?q=%s",
+    "scriptUrl": "https://raw.githubusercontent.com/xdfkenny/xdfkenny-sora-modules/main/anidb/anidb.js",
+    "type": "anime",
+    "downloadSupport": true,
+    "combo": false,
+    "asyncJS": true,
+    "streamAsyncJS": false,
+    "softsub": false,
+    "supportsMojuru": false,
+    "supportsDartotsu": false,
+    "supportsSora": true,
+    "supportsLuna": true,
+    "supportsAnymex": false,
+    "supportsTsumi": false,
+    "supportsHiyoku": false,
+    "supportsShirox": false,
+    "supportsEclipse": true,
+    "languageClean": "English",
+    "hasDub": true,
+    "hasSub": true
+  },
+  {
+    "sourceName": "AniDB",
+    "iconUrl": "https://anidb.app/images/fav-192.png",
     "iconFallbackUrl": [
       "https://raw.githubusercontent.com/xdfkenny/xdfkenny-sora-modules/main/anidb/icon.png",
       "https://www.google.com/s2/favicons?sz=192&domain=anidb.net"
@@ -551,41 +586,6 @@
     "supportsTsumi": false,
     "supportsHiyoku": false,
     "supportsShirox": true,
-    "supportsEclipse": true,
-    "languageClean": "English",
-    "hasDub": true,
-    "hasSub": true
-  },
-  {
-    "sourceName": "AniDB",
-    "iconUrl": "https://anidb.app/images/fav-192.png",
-    "author": {
-      "name": "xdfkenny",
-      "icon": "https://yt3.googleusercontent.com/NHr6Y6qhYIUeoyIBdgeEYArXI1_ebVcLAuf562jPB6WSFTunOwPVuWC90eAG1zmeD6_Wy9_0mTs=s160-c-k-c0x00ffffff-no-rj",
-      "url": "https://github.com/xdfkenny"
-    },
-    "description": "Módulo de AniDB (anidb.app) — el mismo backend que usa ani-cli: búsqueda vía /browse, episodios del API público frontend y streams HLS multi-idioma (jpn/eng) desde los embeds JWPlayer (hls.anidb.app).",
-    "version": "1.0.0",
-    "language": "English (SUB/DUB)",
-    "streamType": "HLS",
-    "quality": "1080p",
-    "baseUrl": "https://anidb.app/",
-    "searchBaseUrl": "https://anidb.app/browse?q=%s",
-    "scriptUrl": "https://raw.githubusercontent.com/xdfkenny/xdfkenny-sora-modules/main/anidb/anidb.js",
-    "type": "anime",
-    "downloadSupport": true,
-    "combo": false,
-    "asyncJS": true,
-    "streamAsyncJS": false,
-    "softsub": false,
-    "supportsMojuru": false,
-    "supportsDartotsu": false,
-    "supportsSora": true,
-    "supportsLuna": true,
-    "supportsAnymex": false,
-    "supportsTsumi": false,
-    "supportsHiyoku": false,
-    "supportsShirox": false,
     "supportsEclipse": true,
     "languageClean": "English",
     "hasDub": true,
@@ -852,7 +852,7 @@
       "icon": "https://yt3.googleusercontent.com/NHr6Y6qhYIUeoyIBdgeEYArXI1_ebVcLAuf562jPB6WSFTunOwPVuWC90eAG1zmeD6_Wy9_0mTs=s160-c-k-c0x00ffffff-no-rj",
       "url": "https://github.com/xdfkenny"
     },
-    "version": "1.2.0",
+    "version": "1.3.0",
     "language": "French",
     "streamType": "MP4",
     "quality": "1080p",
@@ -867,6 +867,42 @@
     "supportsLuna": true,
     "scriptURL": "https://raw.githubusercontent.com/xdfkenny/xdfkenny-sora-modules/main/anime-sama/anime-sama.js",
     "languageClean": "French",
+    "hasDub": false,
+    "hasSub": true
+  },
+  {
+    "sourceName": "AnimeAV1",
+    "iconUrl": "https://animeav1.com/favicon.png",
+    "author": {
+      "name": "50/50",
+      "icon": "https://files.catbox.moe/741wp7.png"
+    },
+    "version": "1.0.1",
+    "language": "Spanish",
+    "languageType": [
+      "Subbed"
+    ],
+    "streamType": "HLS",
+    "quality": "1080p",
+    "baseUrl": "https://animeav1.com/",
+    "searchBaseUrl": "https://animeav1.com/search?q=%s",
+    "scriptUrl": "https://raw.githubusercontent.com/xdfkenny/xdfkenny-sora-modules/main/animeav1/animeav1.js",
+    "type": "anime",
+    "asyncJS": true,
+    "softsub": true,
+    "downloadSupport": false,
+    "note": "Use external player.",
+    "supportsMojuru": true,
+    "supportsDartotsu": true,
+    "supportsSora": true,
+    "supportsLuna": true,
+    "supportsAnymex": true,
+    "supportsTsumi": true,
+    "supportsHiyoku": true,
+    "supportsShirox": true,
+    "supportsEclipse": true,
+    "scriptURL": "https://raw.githubusercontent.com/xdfkenny/xdfkenny-sora-modules/main/animeav1/animeav1.js",
+    "languageClean": "Spanish",
     "hasDub": false,
     "hasSub": true
   },
@@ -908,57 +944,22 @@
     "hasSub": true
   },
   {
-    "sourceName": "AnimeAV1",
-    "iconUrl": "https://animeav1.com/favicon.png",
-    "author": {
-      "name": "50/50",
-      "icon": "https://files.catbox.moe/741wp7.png"
-    },
-    "version": "1.0.1",
-    "language": "Spanish",
-    "languageType": [
-      "Subbed"
-    ],
-    "streamType": "HLS",
-    "quality": "1080p",
-    "baseUrl": "https://animeav1.com/",
-    "searchBaseUrl": "https://animeav1.com/search?q=%s",
-    "scriptUrl": "https://raw.githubusercontent.com/xdfkenny/xdfkenny-sora-modules/main/animeav1/animeav1.js",
-    "type": "anime",
-    "asyncJS": true,
-    "softsub": true,
-    "downloadSupport": false,
-    "note": "Use external player.",
-    "supportsMojuru": true,
-    "supportsDartotsu": true,
-    "supportsSora": true,
-    "supportsLuna": true,
-    "supportsAnymex": true,
-    "supportsTsumi": true,
-    "supportsHiyoku": true,
-    "supportsShirox": true,
-    "supportsEclipse": true,
-    "scriptURL": "https://raw.githubusercontent.com/xdfkenny/xdfkenny-sora-modules/main/animeav1/animeav1.js",
-    "languageClean": "Spanish",
-    "hasDub": false,
-    "hasSub": true
-  },
-  {
     "sourceName": "AnimeDefenders",
     "iconUrl": "https://cdn.jsdelivr.net/gh/756751uosmaqy/vjplayer@main/2fcbd487e5cacb41cbe7802d5ccfc0dc.png",
     "author": {
-      "name": "50/50",
-      "icon": "https://files.catbox.moe/741wp7.png"
+      "name": "xdfkenny",
+      "icon": "https://yt3.googleusercontent.com/NHr6Y6qhYIUeoyIBdgeEYArXI1_ebVcLAuf562jPB6WSFTunOwPVuWC90eAG1zmeD6_Wy9_0mTs=s160-c-k-c0x00ffffff-no-rj",
+      "url": "https://github.com/xdfkenny"
     },
-    "version": "1.0.6",
+    "version": "1.0.8",
     "language": "English",
     "languageType": [
       "Subbed"
     ],
     "streamType": "HLS",
     "quality": "1080p",
-    "baseUrl": "https://ee.anih1.top",
-    "searchBaseUrl": "https://ee.anih1.top",
+    "baseUrl": "https://mmani.com",
+    "searchBaseUrl": "https://mmani.com/ajax.php?search&keyword=%s",
     "scriptUrl": "https://raw.githubusercontent.com/xdfkenny/xdfkenny-sora-modules/main/animedefenders/animedefenders.js",
     "type": "anime",
     "asyncJS": true,
@@ -982,19 +983,18 @@
     "sourceName": "AnimeDefenders",
     "iconUrl": "https://cdn.jsdelivr.net/gh/756751uosmaqy/vjplayer@main/2fcbd487e5cacb41cbe7802d5ccfc0dc.png",
     "author": {
-      "name": "xdfkenny",
-      "icon": "https://yt3.googleusercontent.com/NHr6Y6qhYIUeoyIBdgeEYArXI1_ebVcLAuf562jPB6WSFTunOwPVuWC90eAG1zmeD6_Wy9_0mTs=s160-c-k-c0x00ffffff-no-rj",
-      "url": "https://github.com/xdfkenny"
+      "name": "50/50",
+      "icon": "https://files.catbox.moe/741wp7.png"
     },
-    "version": "1.0.8",
+    "version": "1.0.6",
     "language": "English",
     "languageType": [
       "Subbed"
     ],
     "streamType": "HLS",
     "quality": "1080p",
-    "baseUrl": "https://mmani.com",
-    "searchBaseUrl": "https://mmani.com/ajax.php?search&keyword=%s",
+    "baseUrl": "https://ee.anih1.top",
+    "searchBaseUrl": "https://ee.anih1.top",
     "scriptUrl": "https://raw.githubusercontent.com/xdfkenny/xdfkenny-sora-modules/main/animedefenders/animedefenders.js",
     "type": "anime",
     "asyncJS": true,
@@ -1195,11 +1195,10 @@
     "sourceName": "AnimeLib",
     "iconUrl": "https://i.ibb.co/rfktbGyD/Untitled-design.png",
     "author": {
-      "name": "xdfkenny",
-      "icon": "https://yt3.googleusercontent.com/NHr6Y6qhYIUeoyIBdgeEYArXI1_ebVcLAuf562jPB6WSFTunOwPVuWC90eAG1zmeD6_Wy9_0mTs=s160-c-k-c0x00ffffff-no-rj",
-      "url": "https://github.com/xdfkenny"
+      "name": "50/50",
+      "icon": "https://files.catbox.moe/741wp7.png"
     },
-    "version": "1.0.7",
+    "version": "1.0.6",
     "language": "Russian",
     "languageType": [
       "Dubbed"
@@ -1231,10 +1230,11 @@
     "sourceName": "AnimeLib",
     "iconUrl": "https://i.ibb.co/rfktbGyD/Untitled-design.png",
     "author": {
-      "name": "50/50",
-      "icon": "https://files.catbox.moe/741wp7.png"
+      "name": "xdfkenny",
+      "icon": "https://yt3.googleusercontent.com/NHr6Y6qhYIUeoyIBdgeEYArXI1_ebVcLAuf562jPB6WSFTunOwPVuWC90eAG1zmeD6_Wy9_0mTs=s160-c-k-c0x00ffffff-no-rj",
+      "url": "https://github.com/xdfkenny"
     },
-    "version": "1.0.6",
+    "version": "1.0.7",
     "language": "Russian",
     "languageType": [
       "Dubbed"
@@ -1516,12 +1516,12 @@
       "icon": "https://yt3.googleusercontent.com/NHr6Y6qhYIUeoyIBdgeEYArXI1_ebVcLAuf562jPB6WSFTunOwPVuWC90eAG1zmeD6_Wy9_0mTs=s160-c-k-c0x00ffffff-no-rj",
       "url": "https://github.com/xdfkenny"
     },
-    "version": "1.1.6",
+    "version": "1.1.7",
     "language": "Italian",
     "streamType": "HLS",
     "quality": "1080p",
-    "baseUrl": "https://animeunity.cx/",
-    "searchBaseUrl": "https://animeunity.cx/api/archive?query=%s",
+    "baseUrl": "https://animeunity.cv/",
+    "searchBaseUrl": "https://animeunity.cv/api/archive?query=%s",
     "scriptUrl": "https://raw.githubusercontent.com/xdfkenny/xdfkenny-sora-modules/main/AnimeUnity/animeunity.js",
     "asyncJS": true,
     "type": "anime",
@@ -1644,7 +1644,7 @@
       "icon": "https://yt3.googleusercontent.com/NHr6Y6qhYIUeoyIBdgeEYArXI1_ebVcLAuf562jPB6WSFTunOwPVuWC90eAG1zmeD6_Wy9_0mTs=s160-c-k-c0x00ffffff-no-rj",
       "url": "https://github.com/xdfkenny"
     },
-    "version": "1.1.3",
+    "version": "1.1.4",
     "language": "Italian",
     "streamType": "MP4",
     "quality": "1080p",
@@ -1865,16 +1865,16 @@
     "sourceName": "Aniwave",
     "iconUrl": "https://raw.githubusercontent.com/xdfkenny/xdfkenny-sora-modules/main/aniwave/icon.png",
     "author": {
-      "name": "ibro",
-      "icon": "https://git.luna-app.eu/ibro/services/raw/branch/main/profile.jpg",
-      "url": "https://github.com/xibrox"
+      "name": "xdfkenny",
+      "icon": "https://yt3.googleusercontent.com/NHr6Y6qhYIUeoyIBdgeEYArXI1_ebVcLAuf562jPB6WSFTunOwPVuWC90eAG1zmeD6_Wy9_0mTs=s160-c-k-c0x00ffffff-no-rj",
+      "url": "https://github.com/xdfkenny"
     },
-    "version": "2.0.27",
+    "version": "2.1.0",
     "language": "English",
     "streamType": "HLS",
     "quality": "1080p",
-    "baseUrl": "https://aniwaves.ru/",
-    "searchBaseUrl": "https://aniwaves.ru/filter?keyword=%s",
+    "baseUrl": "https://aniwaves.tv/",
+    "searchBaseUrl": "https://aniwaves.tv/filter?keyword=%s",
     "scriptUrl": "https://raw.githubusercontent.com/xdfkenny/xdfkenny-sora-modules/main/aniwave/aniwave.js",
     "type": "anime",
     "downloadSupport": true,
@@ -1890,16 +1890,16 @@
     "sourceName": "Aniwave",
     "iconUrl": "https://raw.githubusercontent.com/xdfkenny/xdfkenny-sora-modules/main/aniwave/icon.png",
     "author": {
-      "name": "xdfkenny",
-      "icon": "https://yt3.googleusercontent.com/NHr6Y6qhYIUeoyIBdgeEYArXI1_ebVcLAuf562jPB6WSFTunOwPVuWC90eAG1zmeD6_Wy9_0mTs=s160-c-k-c0x00ffffff-no-rj",
-      "url": "https://github.com/xdfkenny"
+      "name": "ibro",
+      "icon": "https://git.luna-app.eu/ibro/services/raw/branch/main/profile.jpg",
+      "url": "https://github.com/xibrox"
     },
-    "version": "2.1.0",
+    "version": "2.0.27",
     "language": "English",
     "streamType": "HLS",
     "quality": "1080p",
-    "baseUrl": "https://aniwaves.tv/",
-    "searchBaseUrl": "https://aniwaves.tv/filter?keyword=%s",
+    "baseUrl": "https://aniwaves.ru/",
+    "searchBaseUrl": "https://aniwaves.ru/filter?keyword=%s",
     "scriptUrl": "https://raw.githubusercontent.com/xdfkenny/xdfkenny-sora-modules/main/aniwave/aniwave.js",
     "type": "anime",
     "downloadSupport": true,
@@ -2169,11 +2169,11 @@
     "sourceName": "DBZ Recut",
     "iconUrl": "https://raw.githubusercontent.com/xdfkenny/xdfkenny-sora-modules/main/dbzRecut/icon.png",
     "author": {
-      "name": "xdfkenny",
-      "icon": "https://yt3.googleusercontent.com/NHr6Y6qhYIUeoyIBdgeEYArXI1_ebVcLAuf562jPB6WSFTunOwPVuWC90eAG1zmeD6_Wy9_0mTs=s160-c-k-c0x00ffffff-no-rj",
-      "url": "https://github.com/xdfkenny"
+      "name": "ibro",
+      "icon": "https://git.luna-app.eu/ibro/services/raw/branch/main/profile.jpg",
+      "url": "https://github.com/xibrox"
     },
-    "version": "1.0.2",
+    "version": "1.0.0",
     "language": "English",
     "streamType": "MP4",
     "quality": "1080p - 720p - 480p",
@@ -2193,11 +2193,11 @@
     "sourceName": "DBZ Recut",
     "iconUrl": "https://raw.githubusercontent.com/xdfkenny/xdfkenny-sora-modules/main/dbzRecut/icon.png",
     "author": {
-      "name": "ibro",
-      "icon": "https://git.luna-app.eu/ibro/services/raw/branch/main/profile.jpg",
-      "url": "https://github.com/xibrox"
+      "name": "xdfkenny",
+      "icon": "https://yt3.googleusercontent.com/NHr6Y6qhYIUeoyIBdgeEYArXI1_ebVcLAuf562jPB6WSFTunOwPVuWC90eAG1zmeD6_Wy9_0mTs=s160-c-k-c0x00ffffff-no-rj",
+      "url": "https://github.com/xdfkenny"
     },
-    "version": "1.0.0",
+    "version": "1.0.2",
     "language": "English",
     "streamType": "MP4",
     "quality": "1080p - 720p - 480p",
@@ -2548,11 +2548,10 @@
     "sourceName": "IPTV-org",
     "iconUrl": "https://files.catbox.moe/q9hxx0.png",
     "author": {
-      "name": "xdfkenny",
-      "icon": "https://yt3.googleusercontent.com/NHr6Y6qhYIUeoyIBdgeEYArXI1_ebVcLAuf562jPB6WSFTunOwPVuWC90eAG1zmeD6_Wy9_0mTs=s160-c-k-c0x00ffffff-no-rj",
-      "url": "https://github.com/xdfkenny"
+      "name": "50/50",
+      "icon": "https://files.catbox.moe/741wp7.png"
     },
-    "version": "1.0.1",
+    "version": "1.0.0",
     "language": "English",
     "languageType": [
       "Native"
@@ -2581,10 +2580,11 @@
     "sourceName": "IPTV-org",
     "iconUrl": "https://files.catbox.moe/q9hxx0.png",
     "author": {
-      "name": "50/50",
-      "icon": "https://files.catbox.moe/741wp7.png"
+      "name": "xdfkenny",
+      "icon": "https://yt3.googleusercontent.com/NHr6Y6qhYIUeoyIBdgeEYArXI1_ebVcLAuf562jPB6WSFTunOwPVuWC90eAG1zmeD6_Wy9_0mTs=s160-c-k-c0x00ffffff-no-rj",
+      "url": "https://github.com/xdfkenny"
     },
-    "version": "1.0.0",
+    "version": "1.0.2",
     "language": "English",
     "languageType": [
       "Native"
@@ -2680,7 +2680,7 @@
       "icon": "https://yt3.googleusercontent.com/NHr6Y6qhYIUeoyIBdgeEYArXI1_ebVcLAuf562jPB6WSFTunOwPVuWC90eAG1zmeD6_Wy9_0mTs=s160-c-k-c0x00ffffff-no-rj",
       "url": "https://github.com/xdfkenny"
     },
-    "version": "1.0.5",
+    "version": "1.0.6",
     "language": "Spanish (DUB)",
     "streamType": "HLS",
     "quality": "1080p",
@@ -2833,11 +2833,10 @@
     "sourceName": "Monoschinos2",
     "iconUrl": "https://files.catbox.moe/jz9l88.png",
     "author": {
-      "name": "xdfkenny",
-      "icon": "https://yt3.googleusercontent.com/NHr6Y6qhYIUeoyIBdgeEYArXI1_ebVcLAuf562jPB6WSFTunOwPVuWC90eAG1zmeD6_Wy9_0mTs=s160-c-k-c0x00ffffff-no-rj",
-      "url": "https://github.com/xdfkenny"
+      "name": "50/50",
+      "icon": "https://files.catbox.moe/741wp7.png"
     },
-    "version": "2.0.0",
+    "version": "1.0.3",
     "language": "Spanish",
     "languageType": [
       "Dubbed",
@@ -2870,10 +2869,11 @@
     "sourceName": "Monoschinos2",
     "iconUrl": "https://files.catbox.moe/jz9l88.png",
     "author": {
-      "name": "50/50",
-      "icon": "https://files.catbox.moe/741wp7.png"
+      "name": "xdfkenny",
+      "icon": "https://yt3.googleusercontent.com/NHr6Y6qhYIUeoyIBdgeEYArXI1_ebVcLAuf562jPB6WSFTunOwPVuWC90eAG1zmeD6_Wy9_0mTs=s160-c-k-c0x00ffffff-no-rj",
+      "url": "https://github.com/xdfkenny"
     },
-    "version": "1.0.3",
+    "version": "2.0.0",
     "language": "Spanish",
     "languageType": [
       "Dubbed",
@@ -2933,11 +2933,11 @@
     "sourceName": "Nakanime",
     "iconUrl": "https://nakanime.tv/favicon.ico",
     "author": {
-      "name": "xdfkenny & MXFia19",
-      "icon": "https://yt3.googleusercontent.com/NHr6Y6qhYIUeoyIBdgeEYArXI1_ebVcLAuf562jPB6WSFTunOwPVuWC90eAG1zmeD6_Wy9_0mTs=s160-c-k-c0x00ffffff-no-rj",
-      "url": "https://github.com/xdfkenny"
+      "name": "MXFia19",
+      "icon": "https://i.pinimg.com/1200x/89/78/33/89783349d3270e4ab071db9a038db8ea.jpg",
+      "url": "https://github.com/MXFia19"
     },
-    "version": "1.0.23",
+    "version": "1.0.22",
     "language": "French",
     "streamType": "HLS/MP4",
     "quality": "1080p",
@@ -2960,11 +2960,11 @@
     "sourceName": "Nakanime",
     "iconUrl": "https://nakanime.tv/favicon.ico",
     "author": {
-      "name": "MXFia19",
-      "icon": "https://i.pinimg.com/1200x/89/78/33/89783349d3270e4ab071db9a038db8ea.jpg",
-      "url": "https://github.com/MXFia19"
+      "name": "xdfkenny & MXFia19",
+      "icon": "https://yt3.googleusercontent.com/NHr6Y6qhYIUeoyIBdgeEYArXI1_ebVcLAuf562jPB6WSFTunOwPVuWC90eAG1zmeD6_Wy9_0mTs=s160-c-k-c0x00ffffff-no-rj",
+      "url": "https://github.com/xdfkenny"
     },
-    "version": "1.0.22",
+    "version": "1.0.23",
     "language": "French",
     "streamType": "HLS/MP4",
     "quality": "1080p",
@@ -3038,10 +3038,11 @@
     "sourceName": "Nimegami",
     "iconUrl": "https://nimegami.id/wp-content/uploads/2018/07/cropped-logo-3v2-192x192.png",
     "author": {
-      "name": "50/50",
-      "icon": "https://files.catbox.moe/741wp7.png"
+      "name": "xdfkenny",
+      "icon": "https://yt3.googleusercontent.com/NHr6Y6qhYIUeoyIBdgeEYArXI1_ebVcLAuf562jPB6WSFTunOwPVuWC90eAG1zmeD6_Wy9_0mTs=s160-c-k-c0x00ffffff-no-rj",
+      "url": "https://github.com/xdfkenny"
     },
-    "version": "1.0.0",
+    "version": "2.0.2",
     "language": "Indonesian",
     "languageType": [
       "Native"
@@ -3073,11 +3074,10 @@
     "sourceName": "Nimegami",
     "iconUrl": "https://nimegami.id/wp-content/uploads/2018/07/cropped-logo-3v2-192x192.png",
     "author": {
-      "name": "xdfkenny",
-      "icon": "https://yt3.googleusercontent.com/NHr6Y6qhYIUeoyIBdgeEYArXI1_ebVcLAuf562jPB6WSFTunOwPVuWC90eAG1zmeD6_Wy9_0mTs=s160-c-k-c0x00ffffff-no-rj",
-      "url": "https://github.com/xdfkenny"
+      "name": "50/50",
+      "icon": "https://files.catbox.moe/741wp7.png"
     },
-    "version": "2.0.1",
+    "version": "1.0.0",
     "language": "Indonesian",
     "languageType": [
       "Native"
@@ -3266,7 +3266,7 @@
       "icon": "https://yt3.googleusercontent.com/NHr6Y6qhYIUeoyIBdgeEYArXI1_ebVcLAuf562jPB6WSFTunOwPVuWC90eAG1zmeD6_Wy9_0mTs=s160-c-k-c0x00ffffff-no-rj",
       "url": "https://github.com/xdfkenny"
     },
-    "version": "1.0.2",
+    "version": "1.0.3",
     "language": "English",
     "languageType": [
       "Subbed"
@@ -3371,6 +3371,30 @@
     "sourceName": "OnWave",
     "iconUrl": "https://onwavedub.org/logo.png",
     "author": {
+      "name": "anonymous",
+      "icon": "https://git.luna-app.eu/avatars/11bb6ee2fdba48e70ee21594f4ac96344358be3bb9770732ba8c406b5cda98f0?size=512$0"
+    },
+    "version": "1.0.3",
+    "language": "Russian",
+    "streamType": "HLS",
+    "quality": "1080p",
+    "baseUrl": "https://onwavedub.org/api/v1",
+    "searchBaseUrl": "https://onwavedub.org/api/v1/catalog?query=%s",
+    "scriptUrl": "https://raw.githubusercontent.com/xdfkenny/xdfkenny-sora-modules/main/onwave/onwave.js",
+    "asyncJS": true,
+    "streamAsyncJS": true,
+    "softsub": false,
+    "type": "anime",
+    "downloadSupport": false,
+    "scriptURL": "https://raw.githubusercontent.com/xdfkenny/xdfkenny-sora-modules/main/onwave/onwave.js",
+    "languageClean": "Russian",
+    "hasDub": false,
+    "hasSub": false
+  },
+  {
+    "sourceName": "OnWave",
+    "iconUrl": "https://onwavedub.org/logo.png",
+    "author": {
       "name": "xdfkenny & anonymous",
       "icon": "https://yt3.googleusercontent.com/NHr6Y6qhYIUeoyIBdgeEYArXI1_ebVcLAuf562jPB6WSFTunOwPVuWC90eAG1zmeD6_Wy9_0mTs=s160-c-k-c0x00ffffff-no-rj",
       "url": "https://github.com/xdfkenny"
@@ -3393,37 +3417,14 @@
     "hasSub": false
   },
   {
-    "sourceName": "OnWave",
-    "iconUrl": "https://onwavedub.org/logo.png",
-    "author": {
-      "name": "anonymous",
-      "icon": "https://git.luna-app.eu/avatars/11bb6ee2fdba48e70ee21594f4ac96344358be3bb9770732ba8c406b5cda98f0?size=512$0"
-    },
-    "version": "1.0.3",
-    "language": "Russian",
-    "streamType": "HLS",
-    "quality": "1080p",
-    "baseUrl": "https://onwavedub.org/api/v1",
-    "searchBaseUrl": "https://onwavedub.org/api/v1/catalog?query=%s",
-    "scriptUrl": "https://raw.githubusercontent.com/xdfkenny/xdfkenny-sora-modules/main/onwave/onwave.js",
-    "asyncJS": true,
-    "streamAsyncJS": true,
-    "softsub": false,
-    "type": "anime",
-    "downloadSupport": false,
-    "scriptURL": "https://raw.githubusercontent.com/xdfkenny/xdfkenny-sora-modules/main/onwave/onwave.js",
-    "languageClean": "Russian",
-    "hasDub": false,
-    "hasSub": false
-  },
-  {
     "sourceName": "Otaku-Streamers",
     "iconUrl": "https://files.catbox.moe/alcwg2.png",
     "author": {
-      "name": "50/50",
-      "icon": "https://files.catbox.moe/741wp7.png"
+      "name": "xdfkenny",
+      "icon": "https://yt3.googleusercontent.com/NHr6Y6qhYIUeoyIBdgeEYArXI1_ebVcLAuf562jPB6WSFTunOwPVuWC90eAG1zmeD6_Wy9_0mTs=s160-c-k-c0x00ffffff-no-rj",
+      "url": "https://github.com/xdfkenny"
     },
-    "version": "1.0.1",
+    "version": "1.00",
     "language": "English",
     "languageType": [
       "Subbed"
@@ -3455,11 +3456,10 @@
     "sourceName": "Otaku-Streamers",
     "iconUrl": "https://files.catbox.moe/alcwg2.png",
     "author": {
-      "name": "xdfkenny",
-      "icon": "https://yt3.googleusercontent.com/NHr6Y6qhYIUeoyIBdgeEYArXI1_ebVcLAuf562jPB6WSFTunOwPVuWC90eAG1zmeD6_Wy9_0mTs=s160-c-k-c0x00ffffff-no-rj",
-      "url": "https://github.com/xdfkenny"
+      "name": "50/50",
+      "icon": "https://files.catbox.moe/741wp7.png"
     },
-    "version": "1.0.4",
+    "version": "1.0.1",
     "language": "English",
     "languageType": [
       "Subbed"
@@ -3527,10 +3527,11 @@
     "sourceName": "Peachify",
     "iconUrl": "https://peachify.top/favicon.ico",
     "author": {
-      "name": "50/50",
-      "icon": "https://files.catbox.moe/741wp7.png"
+      "name": "xdfkenny",
+      "icon": "https://yt3.googleusercontent.com/NHr6Y6qhYIUeoyIBdgeEYArXI1_ebVcLAuf562jPB6WSFTunOwPVuWC90eAG1zmeD6_Wy9_0mTs=s160-c-k-c0x00ffffff-no-rj",
+      "url": "https://github.com/xdfkenny"
     },
-    "version": "1.0.1",
+    "version": "1.0.4",
     "language": "English",
     "languageType": [
       "Native"
@@ -3558,11 +3559,10 @@
     "sourceName": "Peachify",
     "iconUrl": "https://peachify.top/favicon.ico",
     "author": {
-      "name": "xdfkenny",
-      "icon": "https://yt3.googleusercontent.com/NHr6Y6qhYIUeoyIBdgeEYArXI1_ebVcLAuf562jPB6WSFTunOwPVuWC90eAG1zmeD6_Wy9_0mTs=s160-c-k-c0x00ffffff-no-rj",
-      "url": "https://github.com/xdfkenny"
+      "name": "50/50",
+      "icon": "https://files.catbox.moe/741wp7.png"
     },
-    "version": "1.0.4",
+    "version": "1.0.1",
     "language": "English",
     "languageType": [
       "Native"
@@ -3878,10 +3878,11 @@
     "sourceName": "ToonTales",
     "iconUrl": "https://www.toontales.net/wp-content/uploads/cropped-favicon-192x192.png",
     "author": {
-      "name": "50/50",
-      "icon": "https://files.catbox.moe/741wp7.png"
+      "name": "xdfkenny",
+      "icon": "https://yt3.googleusercontent.com/NHr6Y6qhYIUeoyIBdgeEYArXI1_ebVcLAuf562jPB6WSFTunOwPVuWC90eAG1zmeD6_Wy9_0mTs=s160-c-k-c0x00ffffff-no-rj",
+      "url": "https://github.com/xdfkenny"
     },
-    "version": "1.0.0",
+    "version": "1.0.2",
     "language": "English",
     "languageType": [
       "Native"
@@ -3910,11 +3911,10 @@
     "sourceName": "ToonTales",
     "iconUrl": "https://www.toontales.net/wp-content/uploads/cropped-favicon-192x192.png",
     "author": {
-      "name": "xdfkenny",
-      "icon": "https://yt3.googleusercontent.com/NHr6Y6qhYIUeoyIBdgeEYArXI1_ebVcLAuf562jPB6WSFTunOwPVuWC90eAG1zmeD6_Wy9_0mTs=s160-c-k-c0x00ffffff-no-rj",
-      "url": "https://github.com/xdfkenny"
+      "name": "50/50",
+      "icon": "https://files.catbox.moe/741wp7.png"
     },
-    "version": "1.0.2",
+    "version": "1.0.0",
     "language": "English",
     "languageType": [
       "Native"
@@ -3971,7 +3971,7 @@
       "url": "https://github.com/xdfkenny"
     },
     "description": "Torrentio Stremio Addon module for Sora and Luna — search movies and series via Cinemeta and play high quality torrent magnets and video streams.",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "language": "Multi (SUB/DUB)",
     "streamType": "HLS",
     "quality": "4K/1080p",
@@ -4004,7 +4004,7 @@
       "url": "https://github.com/xdfkenny"
     },
     "description": "Torrentio Stremio Addon module for Sora and Luna — search movies and series via Cinemeta and play high quality torrent magnets and video streams.",
-    "version": "1.0.1",
+    "version": "1.0.0",
     "language": "Multi (SUB/DUB)",
     "streamType": "HLS",
     "quality": "4K/1080p",
@@ -4113,7 +4113,7 @@
       "icon": "https://yt3.googleusercontent.com/NHr6Y6qhYIUeoyIBdgeEYArXI1_ebVcLAuf562jPB6WSFTunOwPVuWC90eAG1zmeD6_Wy9_0mTs=s160-c-k-c0x00ffffff-no-rj",
       "url": "https://github.com/xdfkenny"
     },
-    "version": "1.0.6",
+    "version": "1.0.7",
     "language": "English",
     "languageType": [
       "Native"
@@ -4180,6 +4180,37 @@
     "sourceName": "VidEasy",
     "iconUrl": "https://www.videasy.net/logo.png",
     "author": {
+      "name": "50/50",
+      "icon": "https://files.catbox.moe/741wp7.png"
+    },
+    "version": "1.2.0",
+    "language": "English",
+    "languageType": [
+      "Native"
+    ],
+    "streamType": "HLS",
+    "quality": "4K",
+    "baseUrl": "https://player.videasy.net/",
+    "searchBaseUrl": "https://player.videasy.net/",
+    "scriptUrl": "https://raw.githubusercontent.com/xdfkenny/xdfkenny-sora-modules/main/videasy/videasy.js",
+    "type": "shows/movies/anime",
+    "asyncJS": true,
+    "softsub": true,
+    "downloadSupport": false,
+    "supportsSora": true,
+    "supportsLuna": true,
+    "supportsTsumi": true,
+    "supportsHiyoku": true,
+    "supportsEclipse": true,
+    "scriptURL": "https://raw.githubusercontent.com/xdfkenny/xdfkenny-sora-modules/main/videasy/videasy.js",
+    "languageClean": "English",
+    "hasDub": false,
+    "hasSub": true
+  },
+  {
+    "sourceName": "VidEasy",
+    "iconUrl": "https://www.videasy.net/logo.png",
+    "author": {
       "name": "xdfkenny",
       "icon": "https://yt3.googleusercontent.com/NHr6Y6qhYIUeoyIBdgeEYArXI1_ebVcLAuf562jPB6WSFTunOwPVuWC90eAG1zmeD6_Wy9_0mTs=s160-c-k-c0x00ffffff-no-rj",
       "url": "https://github.com/xdfkenny"
@@ -4209,44 +4240,14 @@
     "hasSub": true
   },
   {
-    "sourceName": "VidEasy",
-    "iconUrl": "https://www.videasy.net/logo.png",
-    "author": {
-      "name": "50/50",
-      "icon": "https://files.catbox.moe/741wp7.png"
-    },
-    "version": "1.2.0",
-    "language": "English",
-    "languageType": [
-      "Native"
-    ],
-    "streamType": "HLS",
-    "quality": "4K",
-    "baseUrl": "https://player.videasy.net/",
-    "searchBaseUrl": "https://player.videasy.net/",
-    "scriptUrl": "https://raw.githubusercontent.com/xdfkenny/xdfkenny-sora-modules/main/videasy/videasy.js",
-    "type": "shows/movies/anime",
-    "asyncJS": true,
-    "softsub": true,
-    "downloadSupport": false,
-    "supportsSora": true,
-    "supportsLuna": true,
-    "supportsTsumi": true,
-    "supportsHiyoku": true,
-    "supportsEclipse": true,
-    "scriptURL": "https://raw.githubusercontent.com/xdfkenny/xdfkenny-sora-modules/main/videasy/videasy.js",
-    "languageClean": "English",
-    "hasDub": false,
-    "hasSub": true
-  },
-  {
     "sourceName": "VidFast",
     "iconUrl": "https://files.catbox.moe/i6r78t.png",
     "author": {
-      "name": "50/50",
-      "icon": "https://files.catbox.moe/741wp7.png"
+      "name": "xdfkenny",
+      "icon": "https://yt3.googleusercontent.com/NHr6Y6qhYIUeoyIBdgeEYArXI1_ebVcLAuf562jPB6WSFTunOwPVuWC90eAG1zmeD6_Wy9_0mTs=s160-c-k-c0x00ffffff-no-rj",
+      "url": "https://github.com/xdfkenny"
     },
-    "version": "1.2.4",
+    "version": "1.2.9",
     "language": "English",
     "languageType": [
       "Native"
@@ -4274,11 +4275,10 @@
     "sourceName": "VidFast",
     "iconUrl": "https://files.catbox.moe/i6r78t.png",
     "author": {
-      "name": "xdfkenny",
-      "icon": "https://yt3.googleusercontent.com/NHr6Y6qhYIUeoyIBdgeEYArXI1_ebVcLAuf562jPB6WSFTunOwPVuWC90eAG1zmeD6_Wy9_0mTs=s160-c-k-c0x00ffffff-no-rj",
-      "url": "https://github.com/xdfkenny"
+      "name": "50/50",
+      "icon": "https://files.catbox.moe/741wp7.png"
     },
-    "version": "1.2.8",
+    "version": "1.2.4",
     "language": "English",
     "languageType": [
       "Native"
