@@ -18647,6 +18647,1345 @@
     "hasSub": false
   },
   {
+    "repository": {
+      "name": "xdfkenny Sora Modules",
+      "badgeLabel": "XDF",
+      "website": "https://sora-modules.xdfke.me/",
+      "discord": "https://discord.com/invite/pTJvEHAP7j",
+      "iconUrl": "https://sora-modules.xdfke.me/og-image.png"
+    },
+    "upstream": {
+      "name": "Keiyoushi",
+      "indexUrl": "https://raw.githubusercontent.com/keiyoushi/extensions/repo/index.json",
+      "signingKey": "9add655a78e96c4ec7a53ef89dccb557cb5d767489fac5e785d671a5a75d4da2"
+    },
+    "modules": {
+      "mangataro": [
+        "eu.kanade.tachiyomi.extension.all.mangataro"
+      ],
+      "kaliscan": [
+        "eu.kanade.tachiyomi.extension.en.kaliscanorg"
+      ],
+      "mangadot": [
+        "eu.kanade.tachiyomi.extension.en.mangadotnet"
+      ],
+      "mangafreak": [
+        "eu.kanade.tachiyomi.extension.en.mangafreak"
+      ],
+      "mangaworld": [
+        "eu.kanade.tachiyomi.extension.it.mangaworld"
+      ],
+      "rumanhua1": [
+        "eu.kanade.tachiyomi.extension.zh.rumanhua"
+      ]
+    },
+    "excluded": {
+      "androidWebViewOrCronet": [
+        {
+          "module": "comix",
+          "packages": [
+            "eu.kanade.tachiyomi.extension.en.comix"
+          ],
+          "reason": "Uses Android WebView (keiyoushi.utils.runWebView) and lib:cronet for request signing/decryption; Tachimanga iOS has no Android WebView bridge (Keiyoushi extensions-source#15755)."
+        },
+        {
+          "module": "mangafire",
+          "packages": [
+            "eu.kanade.tachiyomi.extension.all.mangafire"
+          ],
+          "reason": "Challenge solver and VrfSigner call keiyoushi.utils.runWebViewBlocking; relies on Android WebView for anti-bot tokens."
+        },
+        {
+          "module": "batcave",
+          "packages": [
+            "eu.kanade.tachiyomi.extension.en.batcave"
+          ],
+          "reason": "DLE Guard resolver uses android.webkit.CookieManager and keiyoushi.utils.runWebViewBlocking."
+        }
+      ],
+      "needsDeviceVerification": [
+        {
+          "module": "mangadex",
+          "packages": [
+            "eu.kanade.tachiyomi.extension.all.mangadex"
+          ],
+          "reason": "Uses Android preference/UI classes (PreferenceManager, EditTextPreference, TextWatcher, Button, Build) plus SharedPreferences; verify settings and browsing on Tachimanga before shipping."
+        },
+        {
+          "module": "allmanga-novels",
+          "packages": [
+            "eu.kanade.tachiyomi.extension.en.allanime"
+          ],
+          "reason": "Uses android.util.Base64 and SharedPreferences; likely compatible with the Android-compat layer but needs Tachimanga device verification."
+        },
+        {
+          "module": "mangaball",
+          "packages": [
+            "eu.kanade.tachiyomi.extension.all.mangaball"
+          ],
+          "reason": "Uses Android SharedPreferences/PreferenceScreen; needs Tachimanga device verification."
+        },
+        {
+          "module": "mangakatana",
+          "packages": [
+            "eu.kanade.tachiyomi.extension.en.mangakatana"
+          ],
+          "reason": "Uses Android SharedPreferences; needs Tachimanga device verification."
+        },
+        {
+          "module": "weebcentral",
+          "packages": [
+            "eu.kanade.tachiyomi.extension.en.weebcentral"
+          ],
+          "reason": "Uses Android SharedPreferences; needs Tachimanga device verification."
+        }
+      ]
+    },
+    "languageClean": "",
+    "hasDub": false,
+    "hasSub": false
+  },
+  {
+    "name": "xdfkenny Sora Modules",
+    "badgeLabel": "XDF",
+    "signingKey": "9add655a78e96c4ec7a53ef89dccb557cb5d767489fac5e785d671a5a75d4da2",
+    "contact": {
+      "website": "https://sora-modules.xdfke.me/",
+      "discord": "https://discord.com/invite/pTJvEHAP7j"
+    },
+    "iconUrl": "https://sora-modules.xdfke.me/og-image.png",
+    "extensionList": {
+      "extensions": [
+        {
+          "name": "MangaTaro",
+          "packageName": "eu.kanade.tachiyomi.extension.all.mangataro",
+          "resources": {
+            "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/216ab6d/tachiyomi-all.mangataro-v1.6.3.apk",
+            "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/mangataro/res/mipmap-xxxhdpi/ic_launcher.png",
+            "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/216ab6d/tachiyomi-all.mangataro-v1.6.3.jar"
+          },
+          "extensionLib": "1.6",
+          "versionCode": "106003",
+          "versionName": "1.6.3",
+          "contentWarning": "CONTENT_WARNING_MIXED",
+          "sources": [
+            {
+              "id": "8358097306709528603",
+              "name": "MangaTaro",
+              "language": "en",
+              "homeUrl": "https://mangataro.org"
+            },
+            {
+              "id": "1304052096857017174",
+              "name": "MangaTaro",
+              "language": "pt-BR",
+              "homeUrl": "https://mangataro.org"
+            },
+            {
+              "id": "2621248926588127083",
+              "name": "MangaTaro",
+              "language": "it",
+              "homeUrl": "https://mangataro.org"
+            }
+          ]
+        },
+        {
+          "name": "KaliScan.org (unoriginal)",
+          "packageName": "eu.kanade.tachiyomi.extension.en.kaliscanorg",
+          "resources": {
+            "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/216ab6d/tachiyomi-en.kaliscanorg-v1.6.67.apk",
+            "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/kaliscanorg/res/mipmap-xxxhdpi/ic_launcher.png",
+            "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/216ab6d/tachiyomi-en.kaliscanorg-v1.6.67.jar"
+          },
+          "extensionLib": "1.6",
+          "versionCode": "106067",
+          "versionName": "1.6.67",
+          "contentWarning": "CONTENT_WARNING_MIXED",
+          "sources": [
+            {
+              "id": "5815628626283130746",
+              "name": "KaliScan.org (unoriginal)",
+              "language": "en",
+              "homeUrl": "https://kaliscan.org"
+            }
+          ]
+        },
+        {
+          "name": "MangaDot",
+          "packageName": "eu.kanade.tachiyomi.extension.en.mangadotnet",
+          "resources": {
+            "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/0a06b5f-1/tachiyomi-en.mangadotnet-v1.6.35.apk",
+            "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/mangadotnet/res/mipmap-xxxhdpi/ic_launcher.png",
+            "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/0a06b5f-1/tachiyomi-en.mangadotnet-v1.6.35.jar"
+          },
+          "extensionLib": "1.6",
+          "versionCode": "106035",
+          "versionName": "1.6.35",
+          "contentWarning": "CONTENT_WARNING_MIXED",
+          "sources": [
+            {
+              "id": "5133570518916566066",
+              "name": "MangaDot",
+              "language": "ar",
+              "homeUrl": "https://mangadot.to",
+              "mirrorUrls": [
+                "https://mangadot.to",
+                "https://mangadot.net"
+              ]
+            },
+            {
+              "id": "4728703871864086205",
+              "name": "MangaDot",
+              "language": "bn",
+              "homeUrl": "https://mangadot.to",
+              "mirrorUrls": [
+                "https://mangadot.to",
+                "https://mangadot.net"
+              ]
+            },
+            {
+              "id": "4621039982977056475",
+              "name": "MangaDot",
+              "language": "bg",
+              "homeUrl": "https://mangadot.to",
+              "mirrorUrls": [
+                "https://mangadot.to",
+                "https://mangadot.net"
+              ]
+            },
+            {
+              "id": "8689086897953658974",
+              "name": "MangaDot",
+              "language": "my",
+              "homeUrl": "https://mangadot.to",
+              "mirrorUrls": [
+                "https://mangadot.to",
+                "https://mangadot.net"
+              ]
+            },
+            {
+              "id": "4593442970144109426",
+              "name": "MangaDot",
+              "language": "zh",
+              "homeUrl": "https://mangadot.to",
+              "mirrorUrls": [
+                "https://mangadot.to",
+                "https://mangadot.net"
+              ]
+            },
+            {
+              "id": "2076066796458496830",
+              "name": "MangaDot",
+              "language": "zh-Hant",
+              "homeUrl": "https://mangadot.to",
+              "mirrorUrls": [
+                "https://mangadot.to",
+                "https://mangadot.net"
+              ]
+            },
+            {
+              "id": "182506561627032263",
+              "name": "MangaDot",
+              "language": "cs",
+              "homeUrl": "https://mangadot.to",
+              "mirrorUrls": [
+                "https://mangadot.to",
+                "https://mangadot.net"
+              ]
+            },
+            {
+              "id": "522919629093846860",
+              "name": "MangaDot",
+              "language": "da",
+              "homeUrl": "https://mangadot.to",
+              "mirrorUrls": [
+                "https://mangadot.to",
+                "https://mangadot.net"
+              ]
+            },
+            {
+              "id": "5339181991315919474",
+              "name": "MangaDot",
+              "language": "nl",
+              "homeUrl": "https://mangadot.to",
+              "mirrorUrls": [
+                "https://mangadot.to",
+                "https://mangadot.net"
+              ]
+            },
+            {
+              "id": "5900936305360403385",
+              "name": "MangaDot",
+              "language": "en",
+              "homeUrl": "https://mangadot.to",
+              "mirrorUrls": [
+                "https://mangadot.to",
+                "https://mangadot.net"
+              ]
+            },
+            {
+              "id": "5536176722691621839",
+              "name": "MangaDot",
+              "language": "tl",
+              "homeUrl": "https://mangadot.to",
+              "mirrorUrls": [
+                "https://mangadot.to",
+                "https://mangadot.net"
+              ]
+            },
+            {
+              "id": "7568879765052968178",
+              "name": "MangaDot",
+              "language": "fi",
+              "homeUrl": "https://mangadot.to",
+              "mirrorUrls": [
+                "https://mangadot.to",
+                "https://mangadot.net"
+              ]
+            },
+            {
+              "id": "6544312035114371248",
+              "name": "MangaDot",
+              "language": "fr",
+              "homeUrl": "https://mangadot.to",
+              "mirrorUrls": [
+                "https://mangadot.to",
+                "https://mangadot.net"
+              ]
+            },
+            {
+              "id": "7781185259229560796",
+              "name": "MangaDot",
+              "language": "ka",
+              "homeUrl": "https://mangadot.to",
+              "mirrorUrls": [
+                "https://mangadot.to",
+                "https://mangadot.net"
+              ]
+            },
+            {
+              "id": "1739134904773959471",
+              "name": "MangaDot",
+              "language": "de",
+              "homeUrl": "https://mangadot.to",
+              "mirrorUrls": [
+                "https://mangadot.to",
+                "https://mangadot.net"
+              ]
+            },
+            {
+              "id": "6280808899001059050",
+              "name": "MangaDot",
+              "language": "el",
+              "homeUrl": "https://mangadot.to",
+              "mirrorUrls": [
+                "https://mangadot.to",
+                "https://mangadot.net"
+              ]
+            },
+            {
+              "id": "7524478288761759786",
+              "name": "MangaDot",
+              "language": "he",
+              "homeUrl": "https://mangadot.to",
+              "mirrorUrls": [
+                "https://mangadot.to",
+                "https://mangadot.net"
+              ]
+            },
+            {
+              "id": "4686432307246610016",
+              "name": "MangaDot",
+              "language": "hi",
+              "homeUrl": "https://mangadot.to",
+              "mirrorUrls": [
+                "https://mangadot.to",
+                "https://mangadot.net"
+              ]
+            },
+            {
+              "id": "2744567066632059507",
+              "name": "MangaDot",
+              "language": "hu",
+              "homeUrl": "https://mangadot.to",
+              "mirrorUrls": [
+                "https://mangadot.to",
+                "https://mangadot.net"
+              ]
+            },
+            {
+              "id": "8591108444263884327",
+              "name": "MangaDot",
+              "language": "id",
+              "homeUrl": "https://mangadot.to",
+              "mirrorUrls": [
+                "https://mangadot.to",
+                "https://mangadot.net"
+              ]
+            },
+            {
+              "id": "8788147393700258423",
+              "name": "MangaDot",
+              "language": "it",
+              "homeUrl": "https://mangadot.to",
+              "mirrorUrls": [
+                "https://mangadot.to",
+                "https://mangadot.net"
+              ]
+            },
+            {
+              "id": "2305771977147956314",
+              "name": "MangaDot",
+              "language": "ja",
+              "homeUrl": "https://mangadot.to",
+              "mirrorUrls": [
+                "https://mangadot.to",
+                "https://mangadot.net"
+              ]
+            },
+            {
+              "id": "8733946525904795862",
+              "name": "MangaDot",
+              "language": "ko",
+              "homeUrl": "https://mangadot.to",
+              "mirrorUrls": [
+                "https://mangadot.to",
+                "https://mangadot.net"
+              ]
+            },
+            {
+              "id": "5980076819966447323",
+              "name": "MangaDot",
+              "language": "la",
+              "homeUrl": "https://mangadot.to",
+              "mirrorUrls": [
+                "https://mangadot.to",
+                "https://mangadot.net"
+              ]
+            },
+            {
+              "id": "3456620422576095825",
+              "name": "MangaDot",
+              "language": "lt",
+              "homeUrl": "https://mangadot.to",
+              "mirrorUrls": [
+                "https://mangadot.to",
+                "https://mangadot.net"
+              ]
+            },
+            {
+              "id": "2379671138411944871",
+              "name": "MangaDot",
+              "language": "ms",
+              "homeUrl": "https://mangadot.to",
+              "mirrorUrls": [
+                "https://mangadot.to",
+                "https://mangadot.net"
+              ]
+            },
+            {
+              "id": "9192319104809604483",
+              "name": "MangaDot",
+              "language": "mn",
+              "homeUrl": "https://mangadot.to",
+              "mirrorUrls": [
+                "https://mangadot.to",
+                "https://mangadot.net"
+              ]
+            },
+            {
+              "id": "2111970709663576933",
+              "name": "MangaDot",
+              "language": "no",
+              "homeUrl": "https://mangadot.to",
+              "mirrorUrls": [
+                "https://mangadot.to",
+                "https://mangadot.net"
+              ]
+            },
+            {
+              "id": "6840185760082019759",
+              "name": "MangaDot",
+              "language": "fa",
+              "homeUrl": "https://mangadot.to",
+              "mirrorUrls": [
+                "https://mangadot.to",
+                "https://mangadot.net"
+              ]
+            },
+            {
+              "id": "516446519459282312",
+              "name": "MangaDot",
+              "language": "pl",
+              "homeUrl": "https://mangadot.to",
+              "mirrorUrls": [
+                "https://mangadot.to",
+                "https://mangadot.net"
+              ]
+            },
+            {
+              "id": "1374245104599191336",
+              "name": "MangaDot",
+              "language": "pt",
+              "homeUrl": "https://mangadot.to",
+              "mirrorUrls": [
+                "https://mangadot.to",
+                "https://mangadot.net"
+              ]
+            },
+            {
+              "id": "6883842335519142390",
+              "name": "MangaDot",
+              "language": "pt-BR",
+              "homeUrl": "https://mangadot.to",
+              "mirrorUrls": [
+                "https://mangadot.to",
+                "https://mangadot.net"
+              ]
+            },
+            {
+              "id": "7223291528565862680",
+              "name": "MangaDot",
+              "language": "ro",
+              "homeUrl": "https://mangadot.to",
+              "mirrorUrls": [
+                "https://mangadot.to",
+                "https://mangadot.net"
+              ]
+            },
+            {
+              "id": "8911989140118399619",
+              "name": "MangaDot",
+              "language": "ru",
+              "homeUrl": "https://mangadot.to",
+              "mirrorUrls": [
+                "https://mangadot.to",
+                "https://mangadot.net"
+              ]
+            },
+            {
+              "id": "1356109540530417190",
+              "name": "MangaDot",
+              "language": "es",
+              "homeUrl": "https://mangadot.to",
+              "mirrorUrls": [
+                "https://mangadot.to",
+                "https://mangadot.net"
+              ]
+            },
+            {
+              "id": "5046796980408019790",
+              "name": "MangaDot",
+              "language": "es-419",
+              "homeUrl": "https://mangadot.to",
+              "mirrorUrls": [
+                "https://mangadot.to",
+                "https://mangadot.net"
+              ]
+            },
+            {
+              "id": "4958143963089747877",
+              "name": "MangaDot",
+              "language": "sv",
+              "homeUrl": "https://mangadot.to",
+              "mirrorUrls": [
+                "https://mangadot.to",
+                "https://mangadot.net"
+              ]
+            },
+            {
+              "id": "8348427309728988846",
+              "name": "MangaDot",
+              "language": "th",
+              "homeUrl": "https://mangadot.to",
+              "mirrorUrls": [
+                "https://mangadot.to",
+                "https://mangadot.net"
+              ]
+            },
+            {
+              "id": "5964430973280552505",
+              "name": "MangaDot",
+              "language": "tr",
+              "homeUrl": "https://mangadot.to",
+              "mirrorUrls": [
+                "https://mangadot.to",
+                "https://mangadot.net"
+              ]
+            },
+            {
+              "id": "3578850460057110410",
+              "name": "MangaDot",
+              "language": "uk",
+              "homeUrl": "https://mangadot.to",
+              "mirrorUrls": [
+                "https://mangadot.to",
+                "https://mangadot.net"
+              ]
+            },
+            {
+              "id": "3741155905873931805",
+              "name": "MangaDot",
+              "language": "vi",
+              "homeUrl": "https://mangadot.to",
+              "mirrorUrls": [
+                "https://mangadot.to",
+                "https://mangadot.net"
+              ]
+            },
+            {
+              "id": "2441838299826051230",
+              "name": "MangaDot",
+              "language": "zu",
+              "homeUrl": "https://mangadot.to",
+              "mirrorUrls": [
+                "https://mangadot.to",
+                "https://mangadot.net"
+              ]
+            },
+            {
+              "id": "7865090004429530491",
+              "name": "MangaDot",
+              "language": "zh-tw",
+              "homeUrl": "https://mangadot.to",
+              "mirrorUrls": [
+                "https://mangadot.to",
+                "https://mangadot.net"
+              ]
+            },
+            {
+              "id": "4921151708715305490",
+              "name": "MangaDot",
+              "language": "yo",
+              "homeUrl": "https://mangadot.to",
+              "mirrorUrls": [
+                "https://mangadot.to",
+                "https://mangadot.net"
+              ]
+            },
+            {
+              "id": "5601626490491985162",
+              "name": "MangaDot",
+              "language": "uz",
+              "homeUrl": "https://mangadot.to",
+              "mirrorUrls": [
+                "https://mangadot.to",
+                "https://mangadot.net"
+              ]
+            },
+            {
+              "id": "7589823463254376799",
+              "name": "MangaDot",
+              "language": "ur",
+              "homeUrl": "https://mangadot.to",
+              "mirrorUrls": [
+                "https://mangadot.to",
+                "https://mangadot.net"
+              ]
+            },
+            {
+              "id": "8728081113036876931",
+              "name": "MangaDot",
+              "language": "tk",
+              "homeUrl": "https://mangadot.to",
+              "mirrorUrls": [
+                "https://mangadot.to",
+                "https://mangadot.net"
+              ]
+            },
+            {
+              "id": "5231909047029777422",
+              "name": "MangaDot",
+              "language": "to",
+              "homeUrl": "https://mangadot.to",
+              "mirrorUrls": [
+                "https://mangadot.to",
+                "https://mangadot.net"
+              ]
+            },
+            {
+              "id": "2687394203984331406",
+              "name": "MangaDot",
+              "language": "ti",
+              "homeUrl": "https://mangadot.to",
+              "mirrorUrls": [
+                "https://mangadot.to",
+                "https://mangadot.net"
+              ]
+            },
+            {
+              "id": "8979608222684527323",
+              "name": "MangaDot",
+              "language": "te",
+              "homeUrl": "https://mangadot.to",
+              "mirrorUrls": [
+                "https://mangadot.to",
+                "https://mangadot.net"
+              ]
+            },
+            {
+              "id": "1532736845269879240",
+              "name": "MangaDot",
+              "language": "ta",
+              "homeUrl": "https://mangadot.to",
+              "mirrorUrls": [
+                "https://mangadot.to",
+                "https://mangadot.net"
+              ]
+            },
+            {
+              "id": "3300379104794255539",
+              "name": "MangaDot",
+              "language": "tg",
+              "homeUrl": "https://mangadot.to",
+              "mirrorUrls": [
+                "https://mangadot.to",
+                "https://mangadot.net"
+              ]
+            },
+            {
+              "id": "9084839605166631973",
+              "name": "MangaDot",
+              "language": "ss",
+              "homeUrl": "https://mangadot.to",
+              "mirrorUrls": [
+                "https://mangadot.to",
+                "https://mangadot.net"
+              ]
+            },
+            {
+              "id": "5128179410899824788",
+              "name": "MangaDot",
+              "language": "sw",
+              "homeUrl": "https://mangadot.to",
+              "mirrorUrls": [
+                "https://mangadot.to",
+                "https://mangadot.net"
+              ]
+            },
+            {
+              "id": "3424023259825994677",
+              "name": "MangaDot",
+              "language": "so",
+              "homeUrl": "https://mangadot.to",
+              "mirrorUrls": [
+                "https://mangadot.to",
+                "https://mangadot.net"
+              ]
+            },
+            {
+              "id": "4524523410546767783",
+              "name": "MangaDot",
+              "language": "sl",
+              "homeUrl": "https://mangadot.to",
+              "mirrorUrls": [
+                "https://mangadot.to",
+                "https://mangadot.net"
+              ]
+            },
+            {
+              "id": "906841171861851373",
+              "name": "MangaDot",
+              "language": "sk",
+              "homeUrl": "https://mangadot.to",
+              "mirrorUrls": [
+                "https://mangadot.to",
+                "https://mangadot.net"
+              ]
+            },
+            {
+              "id": "5151209771353483688",
+              "name": "MangaDot",
+              "language": "si",
+              "homeUrl": "https://mangadot.to",
+              "mirrorUrls": [
+                "https://mangadot.to",
+                "https://mangadot.net"
+              ]
+            },
+            {
+              "id": "4791489272679823459",
+              "name": "MangaDot",
+              "language": "sd",
+              "homeUrl": "https://mangadot.to",
+              "mirrorUrls": [
+                "https://mangadot.to",
+                "https://mangadot.net"
+              ]
+            },
+            {
+              "id": "667651300545386994",
+              "name": "MangaDot",
+              "language": "sn",
+              "homeUrl": "https://mangadot.to",
+              "mirrorUrls": [
+                "https://mangadot.to",
+                "https://mangadot.net"
+              ]
+            },
+            {
+              "id": "1437553406755071980",
+              "name": "MangaDot",
+              "language": "st",
+              "homeUrl": "https://mangadot.to",
+              "mirrorUrls": [
+                "https://mangadot.to",
+                "https://mangadot.net"
+              ]
+            },
+            {
+              "id": "5247335489585035333",
+              "name": "MangaDot",
+              "language": "sh",
+              "homeUrl": "https://mangadot.to",
+              "mirrorUrls": [
+                "https://mangadot.to",
+                "https://mangadot.net"
+              ]
+            },
+            {
+              "id": "2958846473073557482",
+              "name": "MangaDot",
+              "language": "sr",
+              "homeUrl": "https://mangadot.to",
+              "mirrorUrls": [
+                "https://mangadot.to",
+                "https://mangadot.net"
+              ]
+            },
+            {
+              "id": "6438885774622850088",
+              "name": "MangaDot",
+              "language": "sm",
+              "homeUrl": "https://mangadot.to",
+              "mirrorUrls": [
+                "https://mangadot.to",
+                "https://mangadot.net"
+              ]
+            },
+            {
+              "id": "7682832424883392487",
+              "name": "MangaDot",
+              "language": "rm",
+              "homeUrl": "https://mangadot.to",
+              "mirrorUrls": [
+                "https://mangadot.to",
+                "https://mangadot.net"
+              ]
+            },
+            {
+              "id": "852113960420602047",
+              "name": "MangaDot",
+              "language": "ps",
+              "homeUrl": "https://mangadot.to",
+              "mirrorUrls": [
+                "https://mangadot.to",
+                "https://mangadot.net"
+              ]
+            },
+            {
+              "id": "5594683159745082451",
+              "name": "MangaDot",
+              "language": "ny",
+              "homeUrl": "https://mangadot.to",
+              "mirrorUrls": [
+                "https://mangadot.to",
+                "https://mangadot.net"
+              ]
+            },
+            {
+              "id": "1388001857060182903",
+              "name": "MangaDot",
+              "language": "ne",
+              "homeUrl": "https://mangadot.to",
+              "mirrorUrls": [
+                "https://mangadot.to",
+                "https://mangadot.net"
+              ]
+            },
+            {
+              "id": "4385496560007026082",
+              "name": "MangaDot",
+              "language": "mo",
+              "homeUrl": "https://mangadot.to",
+              "mirrorUrls": [
+                "https://mangadot.to",
+                "https://mangadot.net"
+              ]
+            },
+            {
+              "id": "2403752440512665902",
+              "name": "MangaDot",
+              "language": "mr",
+              "homeUrl": "https://mangadot.to",
+              "mirrorUrls": [
+                "https://mangadot.to",
+                "https://mangadot.net"
+              ]
+            },
+            {
+              "id": "1243113298307153697",
+              "name": "MangaDot",
+              "language": "mi",
+              "homeUrl": "https://mangadot.to",
+              "mirrorUrls": [
+                "https://mangadot.to",
+                "https://mangadot.net"
+              ]
+            },
+            {
+              "id": "763520574319176694",
+              "name": "MangaDot",
+              "language": "mt",
+              "homeUrl": "https://mangadot.to",
+              "mirrorUrls": [
+                "https://mangadot.to",
+                "https://mangadot.net"
+              ]
+            },
+            {
+              "id": "2065097680931770063",
+              "name": "MangaDot",
+              "language": "ml",
+              "homeUrl": "https://mangadot.to",
+              "mirrorUrls": [
+                "https://mangadot.to",
+                "https://mangadot.net"
+              ]
+            },
+            {
+              "id": "3095899732404101103",
+              "name": "MangaDot",
+              "language": "mg",
+              "homeUrl": "https://mangadot.to",
+              "mirrorUrls": [
+                "https://mangadot.to",
+                "https://mangadot.net"
+              ]
+            },
+            {
+              "id": "3378671539429193821",
+              "name": "MangaDot",
+              "language": "mk",
+              "homeUrl": "https://mangadot.to",
+              "mirrorUrls": [
+                "https://mangadot.to",
+                "https://mangadot.net"
+              ]
+            },
+            {
+              "id": "7371980305504255093",
+              "name": "MangaDot",
+              "language": "lb",
+              "homeUrl": "https://mangadot.to",
+              "mirrorUrls": [
+                "https://mangadot.to",
+                "https://mangadot.net"
+              ]
+            },
+            {
+              "id": "6496021153361901915",
+              "name": "MangaDot",
+              "language": "lv",
+              "homeUrl": "https://mangadot.to",
+              "mirrorUrls": [
+                "https://mangadot.to",
+                "https://mangadot.net"
+              ]
+            },
+            {
+              "id": "2817234851765014214",
+              "name": "MangaDot",
+              "language": "lo",
+              "homeUrl": "https://mangadot.to",
+              "mirrorUrls": [
+                "https://mangadot.to",
+                "https://mangadot.net"
+              ]
+            },
+            {
+              "id": "6432074668689969261",
+              "name": "MangaDot",
+              "language": "ky",
+              "homeUrl": "https://mangadot.to",
+              "mirrorUrls": [
+                "https://mangadot.to",
+                "https://mangadot.net"
+              ]
+            },
+            {
+              "id": "642272481774520917",
+              "name": "MangaDot",
+              "language": "ku",
+              "homeUrl": "https://mangadot.to",
+              "mirrorUrls": [
+                "https://mangadot.to",
+                "https://mangadot.net"
+              ]
+            },
+            {
+              "id": "3501653098098324330",
+              "name": "MangaDot",
+              "language": "kk",
+              "homeUrl": "https://mangadot.to",
+              "mirrorUrls": [
+                "https://mangadot.to",
+                "https://mangadot.net"
+              ]
+            },
+            {
+              "id": "735891950196570992",
+              "name": "MangaDot",
+              "language": "kn",
+              "homeUrl": "https://mangadot.to",
+              "mirrorUrls": [
+                "https://mangadot.to",
+                "https://mangadot.net"
+              ]
+            },
+            {
+              "id": "2450590764399511282",
+              "name": "MangaDot",
+              "language": "jv",
+              "homeUrl": "https://mangadot.to",
+              "mirrorUrls": [
+                "https://mangadot.to",
+                "https://mangadot.net"
+              ]
+            },
+            {
+              "id": "1990999442874191049",
+              "name": "MangaDot",
+              "language": "ga",
+              "homeUrl": "https://mangadot.to",
+              "mirrorUrls": [
+                "https://mangadot.to",
+                "https://mangadot.net"
+              ]
+            },
+            {
+              "id": "1212617635525738382",
+              "name": "MangaDot",
+              "language": "ig",
+              "homeUrl": "https://mangadot.to",
+              "mirrorUrls": [
+                "https://mangadot.to",
+                "https://mangadot.net"
+              ]
+            },
+            {
+              "id": "7457818185508918624",
+              "name": "MangaDot",
+              "language": "is",
+              "homeUrl": "https://mangadot.to",
+              "mirrorUrls": [
+                "https://mangadot.to",
+                "https://mangadot.net"
+              ]
+            },
+            {
+              "id": "7370016116750489216",
+              "name": "MangaDot",
+              "language": "ha",
+              "homeUrl": "https://mangadot.to",
+              "mirrorUrls": [
+                "https://mangadot.to",
+                "https://mangadot.net"
+              ]
+            },
+            {
+              "id": "4906990011623468194",
+              "name": "MangaDot",
+              "language": "ht",
+              "homeUrl": "https://mangadot.to",
+              "mirrorUrls": [
+                "https://mangadot.to",
+                "https://mangadot.net"
+              ]
+            },
+            {
+              "id": "7777361906352556467",
+              "name": "MangaDot",
+              "language": "gu",
+              "homeUrl": "https://mangadot.to",
+              "mirrorUrls": [
+                "https://mangadot.to",
+                "https://mangadot.net"
+              ]
+            },
+            {
+              "id": "2649563537157849825",
+              "name": "MangaDot",
+              "language": "gn",
+              "homeUrl": "https://mangadot.to",
+              "mirrorUrls": [
+                "https://mangadot.to",
+                "https://mangadot.net"
+              ]
+            },
+            {
+              "id": "9161576604389142963",
+              "name": "MangaDot",
+              "language": "gl",
+              "homeUrl": "https://mangadot.to",
+              "mirrorUrls": [
+                "https://mangadot.to",
+                "https://mangadot.net"
+              ]
+            },
+            {
+              "id": "403504858442756278",
+              "name": "MangaDot",
+              "language": "fo",
+              "homeUrl": "https://mangadot.to",
+              "mirrorUrls": [
+                "https://mangadot.to",
+                "https://mangadot.net"
+              ]
+            },
+            {
+              "id": "7085366320872721673",
+              "name": "MangaDot",
+              "language": "et",
+              "homeUrl": "https://mangadot.to",
+              "mirrorUrls": [
+                "https://mangadot.to",
+                "https://mangadot.net"
+              ]
+            },
+            {
+              "id": "3900938574086240284",
+              "name": "MangaDot",
+              "language": "eo",
+              "homeUrl": "https://mangadot.to",
+              "mirrorUrls": [
+                "https://mangadot.to",
+                "https://mangadot.net"
+              ]
+            },
+            {
+              "id": "6919139667129890361",
+              "name": "MangaDot",
+              "language": "hr",
+              "homeUrl": "https://mangadot.to",
+              "mirrorUrls": [
+                "https://mangadot.to",
+                "https://mangadot.net"
+              ]
+            },
+            {
+              "id": "466560170889971500",
+              "name": "MangaDot",
+              "language": "cv",
+              "homeUrl": "https://mangadot.to",
+              "mirrorUrls": [
+                "https://mangadot.to",
+                "https://mangadot.net"
+              ]
+            },
+            {
+              "id": "1104434747623062236",
+              "name": "MangaDot",
+              "language": "ceb",
+              "homeUrl": "https://mangadot.to",
+              "mirrorUrls": [
+                "https://mangadot.to",
+                "https://mangadot.net"
+              ]
+            },
+            {
+              "id": "4126429070202050423",
+              "name": "MangaDot",
+              "language": "ca",
+              "homeUrl": "https://mangadot.to",
+              "mirrorUrls": [
+                "https://mangadot.to",
+                "https://mangadot.net"
+              ]
+            },
+            {
+              "id": "6558905765171140287",
+              "name": "MangaDot",
+              "language": "km",
+              "homeUrl": "https://mangadot.to",
+              "mirrorUrls": [
+                "https://mangadot.to",
+                "https://mangadot.net"
+              ]
+            },
+            {
+              "id": "2106727426891515868",
+              "name": "MangaDot",
+              "language": "bs",
+              "homeUrl": "https://mangadot.to",
+              "mirrorUrls": [
+                "https://mangadot.to",
+                "https://mangadot.net"
+              ]
+            },
+            {
+              "id": "6349207918477337222",
+              "name": "MangaDot",
+              "language": "be",
+              "homeUrl": "https://mangadot.to",
+              "mirrorUrls": [
+                "https://mangadot.to",
+                "https://mangadot.net"
+              ]
+            },
+            {
+              "id": "2365190675047124388",
+              "name": "MangaDot",
+              "language": "eu",
+              "homeUrl": "https://mangadot.to",
+              "mirrorUrls": [
+                "https://mangadot.to",
+                "https://mangadot.net"
+              ]
+            },
+            {
+              "id": "8740468699151734392",
+              "name": "MangaDot",
+              "language": "az",
+              "homeUrl": "https://mangadot.to",
+              "mirrorUrls": [
+                "https://mangadot.to",
+                "https://mangadot.net"
+              ]
+            },
+            {
+              "id": "3389751853142685462",
+              "name": "MangaDot",
+              "language": "hy",
+              "homeUrl": "https://mangadot.to",
+              "mirrorUrls": [
+                "https://mangadot.to",
+                "https://mangadot.net"
+              ]
+            },
+            {
+              "id": "1214640310680383515",
+              "name": "MangaDot",
+              "language": "am",
+              "homeUrl": "https://mangadot.to",
+              "mirrorUrls": [
+                "https://mangadot.to",
+                "https://mangadot.net"
+              ]
+            },
+            {
+              "id": "5004953853361383266",
+              "name": "MangaDot",
+              "language": "sq",
+              "homeUrl": "https://mangadot.to",
+              "mirrorUrls": [
+                "https://mangadot.to",
+                "https://mangadot.net"
+              ]
+            },
+            {
+              "id": "626361877295636066",
+              "name": "MangaDot",
+              "language": "af",
+              "homeUrl": "https://mangadot.to",
+              "mirrorUrls": [
+                "https://mangadot.to",
+                "https://mangadot.net"
+              ]
+            },
+            {
+              "id": "4735885360393755385",
+              "name": "MangaDot",
+              "language": "ab",
+              "homeUrl": "https://mangadot.to",
+              "mirrorUrls": [
+                "https://mangadot.to",
+                "https://mangadot.net"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Mangafreak",
+          "packageName": "eu.kanade.tachiyomi.extension.en.mangafreak",
+          "resources": {
+            "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/0a06b5f-1/tachiyomi-en.mangafreak-v1.6.2.apk",
+            "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/mangafreak/res/mipmap-xxxhdpi/ic_launcher.png",
+            "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/0a06b5f-1/tachiyomi-en.mangafreak-v1.6.2.jar"
+          },
+          "extensionLib": "1.6",
+          "versionCode": "106002",
+          "versionName": "1.6.2",
+          "contentWarning": "CONTENT_WARNING_MIXED",
+          "sources": [
+            {
+              "id": "1201694572804778862",
+              "name": "Mangafreak",
+              "language": "en",
+              "homeUrl": "https://ww3.mangafreak.me"
+            }
+          ]
+        },
+        {
+          "name": "Mangaworld",
+          "packageName": "eu.kanade.tachiyomi.extension.it.mangaworld",
+          "resources": {
+            "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/0a06b5f-2/tachiyomi-it.mangaworld-v1.6.3.apk",
+            "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/lib-multisrc/mangaworld/res/mipmap-xxxhdpi/ic_launcher.png",
+            "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/0a06b5f-2/tachiyomi-it.mangaworld-v1.6.3.jar"
+          },
+          "extensionLib": "1.6",
+          "versionCode": "106003",
+          "versionName": "1.6.3",
+          "contentWarning": "CONTENT_WARNING_SAFE",
+          "sources": [
+            {
+              "id": "7114846210461894145",
+              "name": "Mangaworld",
+              "language": "it",
+              "homeUrl": "https://www.mangaworld.me"
+            }
+          ]
+        },
+        {
+          "name": "Rumanhua",
+          "packageName": "eu.kanade.tachiyomi.extension.zh.rumanhua",
+          "resources": {
+            "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/0a06b5f-3/tachiyomi-zh.rumanhua-v1.6.2.apk",
+            "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/zh/rumanhua/res/mipmap-xxxhdpi/ic_launcher.png",
+            "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/0a06b5f-3/tachiyomi-zh.rumanhua-v1.6.2.jar"
+          },
+          "extensionLib": "1.6",
+          "versionCode": "106002",
+          "versionName": "1.6.2",
+          "contentWarning": "CONTENT_WARNING_SAFE",
+          "sources": [
+            {
+              "id": "392262758488714109",
+              "name": "如漫画",
+              "language": "zh",
+              "homeUrl": "https://m.rumanhua2.com"
+            }
+          ]
+        }
+      ]
+    },
+    "languageClean": "",
+    "hasDub": false,
+    "hasSub": false
+  },
+  {
+    "meta": {
+      "name": "xdfkenny Sora Modules",
+      "shortName": "XDF",
+      "website": "https://sora-modules.xdfke.me/",
+      "signingKeyFingerprint": "9add655a78e96c4ec7a53ef89dccb557cb5d767489fac5e785d671a5a75d4da2"
+    },
+    "languageClean": "",
+    "hasDub": false,
+    "hasSub": false
+  },
+  {
     "sourceName": "AnimeJara",
     "iconUrl": "https://animejara.com/wp-content/uploads/2025/12/cropped-LOGO_ANIJARA7.png",
     "author": {
@@ -18686,7 +20025,7 @@
     "iconUrl": "https://henaojara.com/wp-content/uploads/2020/02/cropped-HJ-192x192.png",
     "author": {
       "name": "xdfkenny",
-      "icon": "https://yt3.googleusercontent.com/NHr6Y6qhYIUeoyIBdgeEYArXI1_ebVcLAuf562jPB6WSFTunOwPVuWC90eAG1zmeD6_Wy9_0mTs=s160-c-k-c0x00ffffff-no-rj",
+      "icon": "https://avatars.githubusercontent.com/u/193771869?v=4",
       "url": "https://github.com/xdfkenny"
     },
     "description": "Módulo de AnimeJara — anime y películas en español latino, sub y japones (AnimeJara.com)",
@@ -18721,7 +20060,7 @@
     "iconUrl": "https://github.com/JMcrafter26/sora-modules/blob/main/modules/catflix/icon.png?raw=true",
     "author": {
       "name": "xdfkenny & Cufiy",
-      "icon": "https://yt3.googleusercontent.com/NHr6Y6qhYIUeoyIBdgeEYArXI1_ebVcLAuf562jPB6WSFTunOwPVuWC90eAG1zmeD6_Wy9_0mTs=s160-c-k-c0x00ffffff-no-rj",
+      "icon": "https://avatars.githubusercontent.com/u/193771869?v=4",
       "url": "https://github.com/xdfkenny"
     },
     "version": "1.1.467",
@@ -18744,7 +20083,7 @@
     "iconUrl": "https://flixlatam.com/themes/dooplay/assets/img/favicon.png",
     "author": {
       "name": "xdfkenny",
-      "icon": "https://yt3.googleusercontent.com/NHr6Y6qhYIUeoyIBdgeEYArXI1_ebVcLAuf562jPB6WSFTunOwPVuWC90eAG1zmeD6_Wy9_0mTs=s160-c-k-c0x00ffffff-no-rj",
+      "icon": "https://avatars.githubusercontent.com/u/193771869?v=4",
       "url": "https://github.com/xdfkenny"
     },
     "description": "Módulo de FlixLatam (flixlatam.com) — películas, series y anime en español latino (LAT/SUB). Desde dic-2026 el sitio embebe players externos (embed69.org) en vez de /vidurl/; el módulo descifra su dataLink con AES-256-CBC (clave SHA-256 de LINK_CHALLENGE+LINK_SALT) y resuelve el embed VidHide (morencius.com) desofuscando el P.A.C.K.E.R., con fallback al CDN hls2 y a voe.sx. El máster HLS incluye variantes 480p/720p/1080p.",
@@ -18814,7 +20153,7 @@
     "iconUrl": "https://hydrahd.app/fav-192.png",
     "author": {
       "name": "xdfkenny",
-      "icon": "https://yt3.googleusercontent.com/NHr6Y6qhYIUeoyIBdgeEYArXI1_ebVcLAuf562jPB6WSFTunOwPVuWC90eAG1zmeD6_Wy9_0mTs=s160-c-k-c0x00ffffff-no-rj",
+      "icon": "https://avatars.githubusercontent.com/u/193771869?v=4",
       "url": "https://github.com/xdfkenny"
     },
     "description": "Módulo de HydraHD (hydrahd.app) — películas y series en inglés (sub/dub) con calidad real variable por título, hasta 4K. Cada servidor se etiqueta con su resolución VERDADERA medida del manifiesto HLS y su idioma de audio con bandera (🇬🇧 inglés); los servidores multi-audio (Hydra2/VixSrc) generan una entrada adicional por idioma detectado (🇮🇹 italiano, etc.) que reproduce ese audio por defecto. Streams: agregador OneSRC/Hydra1 (febbox, cineruv, xpass — películas y series) + resolver keyless VixSrc/Hydra2 con selección de audio por idioma; todo en paralelo con timeouts acotados y workers que nunca abortan el resultado. Subtítulos: lista completa de idiomas al instante (playlist + OpenSubtitles REST + v3 + Community); inglés se autoselecciona. Sin claves API.",
@@ -18919,7 +20258,7 @@
     "iconUrl": "https://hydrahd.app/fav-192.png",
     "author": {
       "name": "xdfkenny & Jay (JayGxnzalez)",
-      "icon": "https://yt3.googleusercontent.com/NHr6Y6qhYIUeoyIBdgeEYArXI1_ebVcLAuf562jPB6WSFTunOwPVuWC90eAG1zmeD6_Wy9_0mTs=s160-c-k-c0x00ffffff-no-rj",
+      "icon": "https://avatars.githubusercontent.com/u/193771869?v=4",
       "url": "https://github.com/xdfkenny"
     },
     "description": "HydraHD (hydrahd.app) — módulo unificado de xdfkenny (v2.3.0) con soporte dual de subtítulos: `subtitles` como pares [etiqueta,url] para Sora y `allSubtitles` [{url,label,kind}] para el menú de Shirox. Servidores etiquetados con resolución real, multi-audio por idioma, resolvers keyless (VixSrc, MoviesAPI, xpass) + espejos. Sinopsis real vía Cinemeta. Pósters: IMDb (metahub) para películas con coincidencia exacta, nativo TMDB a alta resolución (w1280) como respaldo. Sin claves API.",
@@ -19070,7 +20409,7 @@
     "iconUrl": "https://kissasian.su/assets/img/favicon.png",
     "author": {
       "name": "xdfkenny",
-      "icon": "https://yt3.googleusercontent.com/NHr6Y6qhYIUeoyIBdgeEYArXI1_ebVcLAuf562jPB6WSFTunOwPVuWC90eAG1zmeD6_Wy9_0mTs=s160-c-k-c0x00ffffff-no-rj",
+      "icon": "https://avatars.githubusercontent.com/u/193771869?v=4",
       "url": "https://github.com/xdfkenny"
     },
     "description": "Modulo de KissAsian (kissasian.ng, sucesor de kissasian.su) — doramas asiaticos con subtitulos en ingles. Busqueda via WordPress ?s=, episodios via lista Madara y streams HLS desencriptados (AES-128-CBC) desde el player de dramavideo.se.",
@@ -19105,7 +20444,7 @@
     "iconUrl": "https://moflix-stream.top/favicon/icon-512x512.png",
     "author": {
       "name": "xdfkenny & Cufiy",
-      "icon": "https://yt3.googleusercontent.com/NHr6Y6qhYIUeoyIBdgeEYArXI1_ebVcLAuf562jPB6WSFTunOwPVuWC90eAG1zmeD6_Wy9_0mTs=s160-c-k-c0x00ffffff-no-rj",
+      "icon": "https://avatars.githubusercontent.com/u/193771869?v=4",
       "url": "https://github.com/xdfkenny"
     },
     "version": "1.1.1",
@@ -19128,7 +20467,7 @@
     "iconUrl": "https://myselfbbs.com/static/favicon.ico",
     "author": {
       "name": "xdfkenny",
-      "icon": "https://yt3.googleusercontent.com/NHr6Y6qhYIUeoyIBdgeEYArXI1_ebVcLAuf562jPB6WSFTunOwPVuWC90eAG1zmeD6_Wy9_0mTs=s160-c-k-c0x00ffffff-no-rj",
+      "icon": "https://avatars.githubusercontent.com/u/193771869?v=4",
       "url": "https://github.com/xdfkenny"
     },
     "description": "Módulo de Myself 動漫 (myselfbbs.com) — anime y pelis en chino/japonés. Búsqueda vía /search?q=, detalles en /vod/<id>.html, episodios vía ep_slug y streams HLS desde /myself_plays/<id>/<slug> (JSON multi-fuente con sonda de alcanzabilidad).",
@@ -19163,7 +20502,7 @@
     "iconUrl": "https://raw.githubusercontent.com/xdfkenny/xdfkenny-sora-modules/main/nunuju/icon.png",
     "author": {
       "name": "xdfkenny",
-      "icon": "https://yt3.googleusercontent.com/NHr6Y6qhYIUeoyIBdgeEYArXI1_ebVcLAuf562jPB6WSFTunOwPVuWC90eAG1zmeD6_Wy9_0mTs=s160-c-k-c0x00ffffff-no-rj",
+      "icon": "https://avatars.githubusercontent.com/u/193771869?v=4",
       "url": "https://github.com/xdfkenny"
     },
     "description": "Módulo de nunuju.tv — películas, series, anime y cortos chinos. Búsqueda vía /vod/search/wd/<palabra>.html, detalles y lista de fuentes en /vod/detail/id/<id>.html, streams HLS resueltos desde la página de reproducción con fallback automático entre servidores (sid) y sonda de alcanzabilidad del m3u8.",
@@ -19223,7 +20562,7 @@
     "iconUrl": "https://www.xgcartoon.com/xgct/icon/favicon-32x32.png",
     "author": {
       "name": "xdfkenny",
-      "icon": "https://yt3.googleusercontent.com/NHr6Y6qhYIUeoyIBdgeEYArXI1_ebVcLAuf562jPB6WSFTunOwPVuWC90eAG1zmeD6_Wy9_0mTs=s160-c-k-c0x00ffffff-no-rj",
+      "icon": "https://avatars.githubusercontent.com/u/193771869?v=4",
       "url": "https://github.com/xdfkenny"
     },
     "description": "Módulo de 西瓜卡通 XG Cartoon (xgcartoon.com) — películas y series de animación en chino/japonés/cantonés. Búsqueda vía /search?q=, detalles y capítulos en /detail/<slug>, streams HLS resueltos vía API content_pframe_url → CDN bzcdn (variante 1080p + master).",
@@ -19293,7 +20632,7 @@
     "iconUrl": "https://raw.githubusercontent.com/xdfkenny/xdfkenny-sora-modules/main/yfsp/icon.png",
     "author": {
       "name": "xdfkenny",
-      "icon": "https://yt3.googleusercontent.com/NHr6Y6qhYIUeoyIBdgeEYArXI1_ebVcLAuf562jPB6WSFTunOwPVuWC90eAG1zmeD6_Wy9_0mTs=s160-c-k-c0x00ffffff-no-rj",
+      "icon": "https://avatars.githubusercontent.com/u/193771869?v=4",
       "url": "https://github.com/xdfkenny"
     },
     "description": "Módulo de YFSP (kubb.tv, sucesor de yfsp.tv) — películas, series, variedades y anime en chino. Usa el API firmado de iYifan: búsqueda sin firma, detalles/episodios/streams vía vv+pub (MD5) con claves rotadas extraídas de la página. Tier gratuito real: 576P (720P/1080P/4K son solo VIP). Reintentos con fallback a=0→a=1 contra rate-limit (code 5) y páginas de error HTML del edge.",

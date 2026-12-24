@@ -8,8 +8,8 @@
     "other"
   ],
   "statistics": {
-    "files_found": 266,
-    "files_processed": 260,
+    "files_found": 269,
+    "files_processed": 263,
     "files_failed": 6,
     "api_added": 0
   },
@@ -93,7 +93,7 @@
         "novels",
         "other"
       ],
-      "total_sources": 239,
+      "total_sources": 242,
       "sources_by_type": {
         "anime": {
           "count": 155,
@@ -322,8 +322,11 @@
           ]
         },
         "other": {
-          "count": 28,
+          "count": 31,
           "sources": [
+            "Unknown",
+            "Unknown",
+            "Unknown",
             "Unknown",
             "Unknown",
             "Unknown",
