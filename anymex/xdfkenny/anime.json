@@ -1340,7 +1340,7 @@
       "icon": "https://avatars.githubusercontent.com/u/193771869?v=4",
       "url": "https://github.com/xdfkenny"
     },
-    "version": "1.0.6",
+    "version": "1.2.0",
     "language": "English",
     "languageType": [
       "Dubbed",
@@ -1348,7 +1348,7 @@
     ],
     "streamType": "HLS",
     "quality": "1080p",
-    "baseUrl": "https://vidmoly.to/",
+    "baseUrl": "https://animenosub.to/",
     "searchBaseUrl": "https://animenosub.to/?s=%s",
     "scriptUrl": "https://raw.githubusercontent.com/xdfkenny/xdfkenny-sora-modules/main/animenosub/animenosub.js",
     "asyncJS": true,
@@ -3176,7 +3176,7 @@
       "icon": "https://avatars.githubusercontent.com/u/193771869?v=4",
       "url": "https://github.com/xdfkenny"
     },
-    "version": "2.0.12",
+    "version": "2.0.14",
     "language": "English",
     "streamType": "MP4",
     "quality": "1080p - 720p - 480p",
@@ -3495,7 +3495,7 @@
       "icon": "https://avatars.githubusercontent.com/u/193771869?v=4",
       "url": "https://github.com/xdfkenny"
     },
-    "version": "1.2.1",
+    "version": "1.2.2",
     "language": "English",
     "languageType": [
       "Dubbed",
@@ -3694,12 +3694,12 @@
       "icon": "https://avatars.githubusercontent.com/u/193771869?v=4",
       "url": "https://github.com/xdfkenny"
     },
-    "version": "2.0.6",
+    "version": "2.0.7",
     "language": "Arabic",
     "streamType": "MP4",
     "quality": "1080p",
-    "baseUrl": "https://ristoanime.org/",
-    "searchBaseUrl": "https://ristoanime.org/?s=%s",
+    "baseUrl": "https://ristoanime.cc/",
+    "searchBaseUrl": "https://ristoanime.cc/?s=%s",
     "scriptUrl": "https://raw.githubusercontent.com/xdfkenny/xdfkenny-sora-modules/main/ristoanime/ristoanime.js",
     "type": "anime",
     "asyncJS": true,
@@ -3791,7 +3791,7 @@
       "icon": "https://avatars.githubusercontent.com/u/193771869?v=4",
       "url": "https://github.com/xdfkenny"
     },
-    "version": "2.0.7",
+    "version": "2.0.9",
     "language": "German",
     "streamType": "HLS",
     "quality": "1080p",
@@ -3876,13 +3876,13 @@
   },
   {
     "sourceName": "ToonTales",
-    "iconUrl": "https://www.toontales.net/wp-content/uploads/cropped-favicon-192x192.png",
+    "iconUrl": "https://www.toontales.net/icon-192.png",
     "author": {
       "name": "xdfkenny",
       "icon": "https://avatars.githubusercontent.com/u/193771869?v=4",
       "url": "https://github.com/xdfkenny"
     },
-    "version": "1.0.2",
+    "version": "1.2.0",
     "language": "English",
     "languageType": [
       "Native"
@@ -3891,7 +3891,7 @@
     "encrypted": true,
     "quality": "1080p",
     "baseUrl": "https://www.toontales.net/",
-    "searchBaseUrl": "https://www.toontales.net/",
+    "searchBaseUrl": "https://www.toontales.net/search/?s=%s",
     "scriptUrl": "https://raw.githubusercontent.com/xdfkenny/xdfkenny-sora-modules/main/toontales/toontales.js",
     "type": "shows",
     "asyncJS": true,
@@ -3947,12 +3947,12 @@
       "icon": "https://avatars.githubusercontent.com/u/193771869?v=4",
       "url": "https://github.com/xdfkenny"
     },
-    "version": "1.1.4",
+    "version": "1.1.6",
     "language": "Arabic",
     "streamType": "HLS & MP4",
     "quality": "1080p",
-    "baseUrl": "https://topcinema.to/",
-    "searchBaseUrl": "https://topcinema.to/search/?query=%s&type=all",
+    "baseUrl": "https://web.topcinema.to/",
+    "searchBaseUrl": "https://web.topcinema.to/search/?query=%s&type=all",
     "scriptUrl": "https://raw.githubusercontent.com/xdfkenny/xdfkenny-sora-modules/main/topcinema/topcinema.js",
     "type": "anime/shows/movies",
     "asyncJS": true,
