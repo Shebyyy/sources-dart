@@ -8,8 +8,8 @@
     "other"
   ],
   "statistics": {
-    "files_found": 269,
-    "files_processed": 263,
+    "files_found": 270,
+    "files_processed": 264,
     "files_failed": 6,
     "api_added": 0
   },
@@ -93,10 +93,10 @@
         "novels",
         "other"
       ],
-      "total_sources": 242,
+      "total_sources": 243,
       "sources_by_type": {
         "anime": {
-          "count": 155,
+          "count": 156,
           "sources": [
             "Unknown",
             "111movies",
@@ -185,6 +185,7 @@
             "IMDb",
             "IPTV-org",
             "IPTV-org",
+            "KAA",
             "Kisskh",
             "Kisskh",
             "Latanime",
@@ -335,10 +336,10 @@
             "Unknown",
             "Unknown",
             "AnimeJara",
-            "AnimeJara",
             "Catflix (Website Down)",
             "FlixLatam",
             "FlixLatam",
+            "HenaoJara",
             "HydraHD",
             "HydraHD",
             "HydraHD",
