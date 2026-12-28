@@ -3211,7 +3211,7 @@
           "quality": "1080p",
           "baseUrl": "https://aniyan.to/",
           "searchBaseUrl": "https://aniyan.to/search?keyword=%s",
-          "scriptUrl": "https://raw.githubusercontent.com/xdfkenny/Sora-Modules/main/aniyan/aniyan.js",
+          "scriptUrl": "https://raw.githubusercontent.com/xdfkenny/xdfkenny-Modules/main/aniyan/aniyan.js",
           "type": "anime",
           "downloadSupport": false,
           "asyncJS": true,
@@ -6061,8 +6061,8 @@
           "languageType": [
             "Translated"
           ],
-          "scriptUrl": "https://raw.githubusercontent.com/xdfkenny/Sora-Modules/main/atsumaru/atsumaru.js",
-          "scriptURL": "https://raw.githubusercontent.com/xdfkenny/Sora-Modules/main/atsumaru/atsumaru.js",
+          "scriptUrl": "https://raw.githubusercontent.com/xdfkenny/xdfkenny-Modules/main/atsumaru/atsumaru.js",
+          "scriptURL": "https://raw.githubusercontent.com/xdfkenny/xdfkenny-Modules/main/atsumaru/atsumaru.js",
           "author": {
             "name": "xdfkenny",
             "iconURL": "https://avatars.githubusercontent.com/u/193771869?v=4",
@@ -6825,7 +6825,7 @@
           "language": "English",
           "baseUrl": "https://readfreecomicsonline.com",
           "searchBaseUrl": "https://readfreecomicsonline.com/?s=%s",
-          "scriptUrl": "https://raw.githubusercontent.com/xdfkenny/Sora-Modules/main/readfreecomicsonline/readfreecomicsonline.js",
+          "scriptUrl": "https://raw.githubusercontent.com/xdfkenny/xdfkenny-Modules/main/readfreecomicsonline/readfreecomicsonline.js",
           "author": {
             "name": "Jay",
             "iconURL": "https://avatars.githubusercontent.com/JayGxnzalez?s=400"
