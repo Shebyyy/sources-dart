@@ -14,44 +14,6 @@
     "api_added": 0
   },
   "repositories": {
-    "cprmichel": {
-      "types": [
-        "anime",
-        "other"
-      ],
-      "total_sources": 5,
-      "sources_by_type": {
-        "anime": {
-          "count": 2,
-          "sources": [
-            "Kinoger",
-            "Moflix"
-          ]
-        },
-        "other": {
-          "count": 3,
-          "sources": [
-            "Unknown",
-            "Unknown",
-            "NFLBite"
-          ]
-        }
-      }
-    },
-    "alexrica": {
-      "types": [
-        "anime"
-      ],
-      "total_sources": 1,
-      "sources_by_type": {
-        "anime": {
-          "count": 1,
-          "sources": [
-            "JKanime"
-          ]
-        }
-      }
-    },
     "mxfia19": {
       "types": [
         "anime",
@@ -358,6 +320,44 @@
             "XgCartoon",
             "YFSP",
             "酷播TV (YFSP)"
+          ]
+        }
+      }
+    },
+    "alexrica": {
+      "types": [
+        "anime"
+      ],
+      "total_sources": 1,
+      "sources_by_type": {
+        "anime": {
+          "count": 1,
+          "sources": [
+            "JKanime"
+          ]
+        }
+      }
+    },
+    "cprmichel": {
+      "types": [
+        "anime",
+        "other"
+      ],
+      "total_sources": 5,
+      "sources_by_type": {
+        "anime": {
+          "count": 2,
+          "sources": [
+            "Kinoger",
+            "Moflix"
+          ]
+        },
+        "other": {
+          "count": 3,
+          "sources": [
+            "Unknown",
+            "Unknown",
+            "NFLBite"
           ]
         }
       }
