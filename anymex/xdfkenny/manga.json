@@ -171,40 +171,6 @@
   },
   {
     "sourceName": "Comix",
-    "iconUrl": "https://comix.to/favicon.ico",
-    "iconURL": "https://comix.to/favicon.ico",
-    "author": {
-      "name": "xdfkenny",
-      "icon": "https://yt3.googleusercontent.com/NHr6Y6qhYIUeoyIBdgeEYArXI1_ebVcLAuf562jPB6WSFTunOwPVuWC90eAG1zmeD6_Wy9_0mTs=s160-c-k-c0x00ffffff-no-rj",
-      "url": "https://github.com/xdfkenny"
-    },
-    "description": "Módulo tipo manga de Comix (comix.to / comix.ws) — cómics y manga en inglés vía su API protegida por el SDK anti-scraping X-Scramble. Implementación 100% JS del token `_` por request y del descifrado de respuestas (cadenas de cajas-S con claves extraídas del chunk seguro), sin proxy ni navegador. Resiliencia estilo AllManga: fallback multi-host (comix.to → comix.ws), cabeceras completas de navegador y clasificación de fallos Cloudflare/502 en el log. Contrato mangas de kanzen: searchResults / extractDetails / extractChapters / extractImages con salida cruda.",
-    "version": "1.1.3",
-    "language": "English",
-    "languageType": [
-      "Translated"
-    ],
-    "streamType": "mangas",
-    "quality": "Alta",
-    "baseUrl": "https://comix.to/",
-    "searchBaseUrl": "https://comix.to/browse?q=%s",
-    "scriptUrl": "https://raw.githubusercontent.com/xdfkenny/xdfkenny-sora-modules/main/comix/comix.js",
-    "scriptURL": "https://raw.githubusercontent.com/xdfkenny/xdfkenny-sora-modules/main/comix/comix.js",
-    "type": "mangas",
-    "downloadSupport": false,
-    "asyncJS": true,
-    "softsub": false,
-    "supportsDartotsu": false,
-    "supportsLuna": true,
-    "supportsAnymex": false,
-    "supportsEclipse": true,
-    "supportsShirox": false,
-    "languageClean": "English",
-    "hasDub": false,
-    "hasSub": false
-  },
-  {
-    "sourceName": "Comix",
     "iconUrl": "https://comix.ws/favicon.ico",
     "iconURL": "https://comix.ws/favicon.ico",
     "author": {
@@ -222,6 +188,40 @@
     "quality": "Alta",
     "baseUrl": "https://comix.ws/",
     "searchBaseUrl": "https://comix.ws/browse?q=%s",
+    "scriptUrl": "https://raw.githubusercontent.com/xdfkenny/xdfkenny-sora-modules/main/comix/comix.js",
+    "scriptURL": "https://raw.githubusercontent.com/xdfkenny/xdfkenny-sora-modules/main/comix/comix.js",
+    "type": "mangas",
+    "downloadSupport": false,
+    "asyncJS": true,
+    "softsub": false,
+    "supportsDartotsu": false,
+    "supportsLuna": true,
+    "supportsAnymex": false,
+    "supportsEclipse": true,
+    "supportsShirox": false,
+    "languageClean": "English",
+    "hasDub": false,
+    "hasSub": false
+  },
+  {
+    "sourceName": "Comix",
+    "iconUrl": "https://comix.to/favicon.ico",
+    "iconURL": "https://comix.to/favicon.ico",
+    "author": {
+      "name": "xdfkenny",
+      "icon": "https://yt3.googleusercontent.com/NHr6Y6qhYIUeoyIBdgeEYArXI1_ebVcLAuf562jPB6WSFTunOwPVuWC90eAG1zmeD6_Wy9_0mTs=s160-c-k-c0x00ffffff-no-rj",
+      "url": "https://github.com/xdfkenny"
+    },
+    "description": "Módulo tipo manga de Comix (comix.to / comix.ws) — cómics y manga en inglés vía su API protegida por el SDK anti-scraping X-Scramble. Implementación 100% JS del token `_` por request y del descifrado de respuestas (cadenas de cajas-S con claves extraídas del chunk seguro), sin proxy ni navegador. Resiliencia estilo AllManga: fallback multi-host (comix.to → comix.ws), cabeceras completas de navegador y clasificación de fallos Cloudflare/502 en el log. Contrato mangas de kanzen: searchResults / extractDetails / extractChapters / extractImages con salida cruda.",
+    "version": "1.1.3",
+    "language": "English",
+    "languageType": [
+      "Translated"
+    ],
+    "streamType": "mangas",
+    "quality": "Alta",
+    "baseUrl": "https://comix.to/",
+    "searchBaseUrl": "https://comix.to/browse?q=%s",
     "scriptUrl": "https://raw.githubusercontent.com/xdfkenny/xdfkenny-sora-modules/main/comix/comix.js",
     "scriptURL": "https://raw.githubusercontent.com/xdfkenny/xdfkenny-sora-modules/main/comix/comix.js",
     "type": "mangas",
@@ -364,33 +364,6 @@
   {
     "sourceName": "MangaBuddy",
     "iconURL": "https://mangabuddy.com/static/sites/mangabuddy/icons/apple-touch-icon.png",
-    "version": "2.0",
-    "language": "English",
-    "languageType": [
-      "Translated"
-    ],
-    "scriptURL": "https://raw.githubusercontent.com/xdfkenny/xdfkenny-sora-modules/main/mangabuddy/mangabuddy.js",
-    "author": {
-      "name": "50/50",
-      "iconURL": "https://files.catbox.moe/741wp7.png"
-    },
-    "type": "mangas",
-    "supportsDartotsu": true,
-    "supportsLuna": true,
-    "supportsAnymex": true,
-    "supportsEclipse": true,
-    "supportsShirox": true,
-    "scriptUrl": "https://raw.githubusercontent.com/xdfkenny/xdfkenny-sora-modules/main/mangabuddy/mangabuddy.js",
-    "streamType": "mangas",
-    "quality": "N/A",
-    "asyncJS": true,
-    "languageClean": "English",
-    "hasDub": false,
-    "hasSub": false
-  },
-  {
-    "sourceName": "MangaBuddy",
-    "iconURL": "https://mangabuddy.com/static/sites/mangabuddy/icons/apple-touch-icon.png",
     "version": "2.3",
     "language": "English",
     "languageType": [
@@ -415,6 +388,33 @@
     "asyncJS": true,
     "baseUrl": "https://comizy.io/",
     "searchBaseUrl": "https://comizy.io/search?q=%s",
+    "languageClean": "English",
+    "hasDub": false,
+    "hasSub": false
+  },
+  {
+    "sourceName": "MangaBuddy",
+    "iconURL": "https://mangabuddy.com/static/sites/mangabuddy/icons/apple-touch-icon.png",
+    "version": "2.0",
+    "language": "English",
+    "languageType": [
+      "Translated"
+    ],
+    "scriptURL": "https://raw.githubusercontent.com/xdfkenny/xdfkenny-sora-modules/main/mangabuddy/mangabuddy.js",
+    "author": {
+      "name": "50/50",
+      "iconURL": "https://files.catbox.moe/741wp7.png"
+    },
+    "type": "mangas",
+    "supportsDartotsu": true,
+    "supportsLuna": true,
+    "supportsAnymex": true,
+    "supportsEclipse": true,
+    "supportsShirox": true,
+    "scriptUrl": "https://raw.githubusercontent.com/xdfkenny/xdfkenny-sora-modules/main/mangabuddy/mangabuddy.js",
+    "streamType": "mangas",
+    "quality": "N/A",
+    "asyncJS": true,
     "languageClean": "English",
     "hasDub": false,
     "hasSub": false
@@ -604,33 +604,6 @@
   {
     "sourceName": "MangaFreak",
     "iconURL": "https://files.catbox.moe/903u7e.png",
-    "version": "1.0.3",
-    "language": "English",
-    "languageType": [
-      "Translated"
-    ],
-    "scriptURL": "https://raw.githubusercontent.com/xdfkenny/xdfkenny-sora-modules/main/mangafreak/mangafreak.js",
-    "author": {
-      "name": "50/50",
-      "iconURL": "https://files.catbox.moe/741wp7.png"
-    },
-    "type": "mangas",
-    "supportsDartotsu": true,
-    "supportsLuna": true,
-    "supportsAnymex": true,
-    "supportsEclipse": true,
-    "supportsShirox": true,
-    "scriptUrl": "https://raw.githubusercontent.com/xdfkenny/xdfkenny-sora-modules/main/mangafreak/mangafreak.js",
-    "streamType": "mangas",
-    "quality": "N/A",
-    "asyncJS": true,
-    "languageClean": "English",
-    "hasDub": false,
-    "hasSub": false
-  },
-  {
-    "sourceName": "MangaFreak",
-    "iconURL": "https://files.catbox.moe/903u7e.png",
     "version": "1.0.6",
     "language": "English",
     "languageType": [
@@ -655,6 +628,33 @@
     "asyncJS": true,
     "baseUrl": "https://ww3.mangafreak.me/",
     "searchBaseUrl": "https://ww3.mangafreak.me/Find/%s",
+    "languageClean": "English",
+    "hasDub": false,
+    "hasSub": false
+  },
+  {
+    "sourceName": "MangaFreak",
+    "iconURL": "https://files.catbox.moe/903u7e.png",
+    "version": "1.0.3",
+    "language": "English",
+    "languageType": [
+      "Translated"
+    ],
+    "scriptURL": "https://raw.githubusercontent.com/xdfkenny/xdfkenny-sora-modules/main/mangafreak/mangafreak.js",
+    "author": {
+      "name": "50/50",
+      "iconURL": "https://files.catbox.moe/741wp7.png"
+    },
+    "type": "mangas",
+    "supportsDartotsu": true,
+    "supportsLuna": true,
+    "supportsAnymex": true,
+    "supportsEclipse": true,
+    "supportsShirox": true,
+    "scriptUrl": "https://raw.githubusercontent.com/xdfkenny/xdfkenny-sora-modules/main/mangafreak/mangafreak.js",
+    "streamType": "mangas",
+    "quality": "N/A",
+    "asyncJS": true,
     "languageClean": "English",
     "hasDub": false,
     "hasSub": false
@@ -817,33 +817,6 @@
   {
     "sourceName": "MangaWorld",
     "iconUrl": "https://www.mangaworld.mx/public/assets/seo/favicon-96x96.png",
-    "version": "1.0.0",
-    "language": "Italian",
-    "languageType": [
-      "Translated"
-    ],
-    "scriptURL": "https://raw.githubusercontent.com/xdfkenny/xdfkenny-sora-modules/main/mangaworld/mangaworld.js",
-    "author": {
-      "name": "50/50",
-      "icon": "https://files.catbox.moe/741wp7.png"
-    },
-    "type": "mangas",
-    "supportsDartotsu": true,
-    "supportsLuna": true,
-    "supportsAnymex": true,
-    "supportsEclipse": true,
-    "supportsShirox": true,
-    "scriptUrl": "https://raw.githubusercontent.com/xdfkenny/xdfkenny-sora-modules/main/mangaworld/mangaworld.js",
-    "streamType": "mangas",
-    "quality": "N/A",
-    "asyncJS": true,
-    "languageClean": "Italian",
-    "hasDub": false,
-    "hasSub": false
-  },
-  {
-    "sourceName": "MangaWorld",
-    "iconUrl": "https://www.mangaworld.mx/public/assets/seo/favicon-96x96.png",
     "version": "1.0.3",
     "language": "Italian",
     "languageType": [
@@ -867,6 +840,33 @@
     "asyncJS": true,
     "baseUrl": "https://www.mangaworld.me/",
     "searchBaseUrl": "https://www.mangaworld.me/archive?keyword=%s",
+    "languageClean": "Italian",
+    "hasDub": false,
+    "hasSub": false
+  },
+  {
+    "sourceName": "MangaWorld",
+    "iconUrl": "https://www.mangaworld.mx/public/assets/seo/favicon-96x96.png",
+    "version": "1.0.0",
+    "language": "Italian",
+    "languageType": [
+      "Translated"
+    ],
+    "scriptURL": "https://raw.githubusercontent.com/xdfkenny/xdfkenny-sora-modules/main/mangaworld/mangaworld.js",
+    "author": {
+      "name": "50/50",
+      "icon": "https://files.catbox.moe/741wp7.png"
+    },
+    "type": "mangas",
+    "supportsDartotsu": true,
+    "supportsLuna": true,
+    "supportsAnymex": true,
+    "supportsEclipse": true,
+    "supportsShirox": true,
+    "scriptUrl": "https://raw.githubusercontent.com/xdfkenny/xdfkenny-sora-modules/main/mangaworld/mangaworld.js",
+    "streamType": "mangas",
+    "quality": "N/A",
+    "asyncJS": true,
     "languageClean": "Italian",
     "hasDub": false,
     "hasSub": false
@@ -988,30 +988,6 @@
   {
     "sourceName": "Scan Sama",
     "iconURL": "https://raw.githubusercontent.com/Anime-Sama/IMG/img/autres/logo.png",
-    "version": "1.2.3",
-    "language": "French",
-    "languageType": [
-      "Translated"
-    ],
-    "scriptURL": "https://raw.githubusercontent.com/xdfkenny/xdfkenny-sora-modules/main/scan-sama/scan-sama.js",
-    "author": {
-      "name": "MXFia19",
-      "iconURL": "https://i.pinimg.com/1200x/89/78/33/89783349d3270e4ab071db9a038db8ea.jpg"
-    },
-    "type": "mangas",
-    "baseURL": "https://anime-sama.to/",
-    "searchBaseURL": "https://anime-sama.to/catalogue/",
-    "scriptUrl": "https://raw.githubusercontent.com/xdfkenny/xdfkenny-sora-modules/main/scan-sama/scan-sama.js",
-    "streamType": "mangas",
-    "quality": "N/A",
-    "asyncJS": true,
-    "languageClean": "French",
-    "hasDub": false,
-    "hasSub": false
-  },
-  {
-    "sourceName": "Scan Sama",
-    "iconURL": "https://raw.githubusercontent.com/Anime-Sama/IMG/img/autres/logo.png",
     "version": "1.3.0",
     "language": "French",
     "languageType": [
@@ -1033,6 +1009,30 @@
     "asyncJS": true,
     "baseUrl": "https://anime-sama.tv/",
     "searchBaseUrl": "https://anime-sama.tv/template-php/defaut/fetch.php",
+    "languageClean": "French",
+    "hasDub": false,
+    "hasSub": false
+  },
+  {
+    "sourceName": "Scan Sama",
+    "iconURL": "https://raw.githubusercontent.com/Anime-Sama/IMG/img/autres/logo.png",
+    "version": "1.2.3",
+    "language": "French",
+    "languageType": [
+      "Translated"
+    ],
+    "scriptURL": "https://raw.githubusercontent.com/xdfkenny/xdfkenny-sora-modules/main/scan-sama/scan-sama.js",
+    "author": {
+      "name": "MXFia19",
+      "iconURL": "https://i.pinimg.com/1200x/89/78/33/89783349d3270e4ab071db9a038db8ea.jpg"
+    },
+    "type": "mangas",
+    "baseURL": "https://anime-sama.to/",
+    "searchBaseURL": "https://anime-sama.to/catalogue/",
+    "scriptUrl": "https://raw.githubusercontent.com/xdfkenny/xdfkenny-sora-modules/main/scan-sama/scan-sama.js",
+    "streamType": "mangas",
+    "quality": "N/A",
+    "asyncJS": true,
     "languageClean": "French",
     "hasDub": false,
     "hasSub": false
@@ -1069,33 +1069,6 @@
   {
     "sourceName": "WeebCentral",
     "iconURL": "https://favicons.statusgator.com/1bi5zotvuQiK08wI.png",
-    "version": "1.1",
-    "language": "English",
-    "languageType": [
-      "Translated"
-    ],
-    "scriptURL": "https://raw.githubusercontent.com/xdfkenny/xdfkenny-sora-modules/main/weebcentral/weebcentral.js",
-    "author": {
-      "name": "50/50",
-      "iconURL": "https://files.catbox.moe/741wp7.png"
-    },
-    "type": "mangas",
-    "supportsDartotsu": true,
-    "supportsLuna": true,
-    "supportsAnymex": true,
-    "supportsEclipse": true,
-    "supportsShirox": true,
-    "scriptUrl": "https://raw.githubusercontent.com/xdfkenny/xdfkenny-sora-modules/main/weebcentral/weebcentral.js",
-    "streamType": "mangas",
-    "quality": "N/A",
-    "asyncJS": true,
-    "languageClean": "English",
-    "hasDub": false,
-    "hasSub": false
-  },
-  {
-    "sourceName": "WeebCentral",
-    "iconURL": "https://favicons.statusgator.com/1bi5zotvuQiK08wI.png",
     "version": "1.3",
     "language": "English",
     "languageType": [
@@ -1120,6 +1093,33 @@
     "asyncJS": true,
     "baseUrl": "https://weebcentral.com/",
     "searchBaseUrl": "https://weebcentral.com/search/simple?text=%s",
+    "languageClean": "English",
+    "hasDub": false,
+    "hasSub": false
+  },
+  {
+    "sourceName": "WeebCentral",
+    "iconURL": "https://favicons.statusgator.com/1bi5zotvuQiK08wI.png",
+    "version": "1.1",
+    "language": "English",
+    "languageType": [
+      "Translated"
+    ],
+    "scriptURL": "https://raw.githubusercontent.com/xdfkenny/xdfkenny-sora-modules/main/weebcentral/weebcentral.js",
+    "author": {
+      "name": "50/50",
+      "iconURL": "https://files.catbox.moe/741wp7.png"
+    },
+    "type": "mangas",
+    "supportsDartotsu": true,
+    "supportsLuna": true,
+    "supportsAnymex": true,
+    "supportsEclipse": true,
+    "supportsShirox": true,
+    "scriptUrl": "https://raw.githubusercontent.com/xdfkenny/xdfkenny-sora-modules/main/weebcentral/weebcentral.js",
+    "streamType": "mangas",
+    "quality": "N/A",
+    "asyncJS": true,
     "languageClean": "English",
     "hasDub": false,
     "hasSub": false
